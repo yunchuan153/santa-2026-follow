@@ -323,12 +323,13 @@ def main():
             total0 = total
             print(f"[gain] {ref}: 总分 -> {total} (差 {n_chg:+d})")
             save_best(best)
-    if changed_any and os.environ.get("AUTO_SUBMIT") == "1":
+    if os.environ.get("AUTO_SUBMIT") == "1":
         prev = state.get("last_submitted")
-        if try_submit(total0, api, state):
-            state_dirty = True
-            append_log([time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()), "submit",
-                        total0, total0 - (prev or total0), 0, 0])
+        if prev is None or total0 < prev:
+            if try_submit(total0, api, state):
+                state_dirty = True
+                append_log([time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()), "submit",
+                            total0, total0 - (prev or total0), 0, 0])
     if state_dirty:
         save_state(state)
     if changed_any or state_dirty:
