@@ -8,6 +8,8 @@
   4. 与 best_from_public.csv 逐题合并：只在校验通过且更短时替换
   5. 只有发生实际变化才写 state.json / follow_log.csv / best_from_public.csv，
      由 workflow 决定是否 git commit。
+  6. AUTO_SUBMIT=1 且总分好于 last_submitted 时，自动提交到 Kaggle
+     （一天最多 48 轮、只在分数变好时提交，远低于每天 100 次上限）。
 
 只处理公开数据的最小合并；私有改进不进这个仓库。
 """
@@ -86,9 +88,10 @@ def read_state(path="state.json"):
     try:
         with open(path, encoding="utf-8") as f:
             s = json.load(f)
-        return dict(white=dict(s.get("white", {})), block=list(s.get("block", [])))
+        return dict(white=dict(s.get("white", {})), block=list(s.get("block", [])),
+                    last_submitted=s.get("last_submitted"))
     except Exception:
-        return dict(white={}, block=[])
+        return dict(white={}, block=[], last_submitted=None)
 
 
 def save_state(state, path="state.json"):
@@ -123,6 +126,32 @@ def append_log(line, path="follow_log.csv"):
         if new_file:
             w.writerow(["date_utc", "source", "total", "delta", "replaced", "winners"])
         w.writerow(line)
+
+
+def try_submit(total, api, state):
+    """总分好于上次已提交分数时，生成提交文件并自动提交（AUTO_SUBMIT=1 时调用）。
+
+    提交文件写 _tmp/（已 gitignore，不进仓库）。提交成功才更新 last_submitted。
+    返回提交结果摘要或 None（无需提交/失败）。
+    """
+    last = state.get("last_submitted")
+    if last is not None and total >= last:
+        return None
+    out = os.path.join("_tmp", "submission.csv")
+    with open(out, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "program"])
+        for pid, prog in sorted(read_best("best_from_public.csv").items()):
+            w.writerow([pid, json.dumps(prog, separators=(",", ":"))])
+    try:
+        res = api.competition_submit(out, f"follow {total}", "santa-2026")
+        msg = str(getattr(res, "message", res) or "")[:200]
+    except Exception as e:
+        print(f"[submit] 失败（下轮重试）: {e!r}")
+        return None
+    state["last_submitted"] = total
+    print(f"[submit] OK total={total} {msg}")
+    return msg
 
 
 # ---------------------------------------------------------------- Kaggle 接口
@@ -294,6 +323,12 @@ def main():
             total0 = total
             print(f"[gain] {ref}: 总分 -> {total} (差 {n_chg:+d})")
             save_best(best)
+    if changed_any and os.environ.get("AUTO_SUBMIT") == "1":
+        prev = state.get("last_submitted")
+        if try_submit(total0, api, state):
+            state_dirty = True
+            append_log([time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()), "submit",
+                        total0, total0 - (prev or total0), 0, 0])
     if state_dirty:
         save_state(state)
     if changed_any or state_dirty:
