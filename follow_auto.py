@@ -21,10 +21,12 @@ import sys
 import time
 import zipfile
 
+KAGGLE_API_ERROR = None
 try:
     from kaggle.api.kaggle_api_extended import KaggleApi
-except ImportError:
+except Exception as e:
     KaggleApi = None
+    KAGGLE_API_ERROR = f"{type(e).__name__}: {e}"
 
 SEARCH = "santa-2026"
 PAGES = 2
@@ -126,6 +128,8 @@ def append_log(line, path="follow_log.csv"):
 # ---------------------------------------------------------------- Kaggle 接口
 
 def get_api():
+    if KaggleApi is None:
+        raise RuntimeError(f"kaggle API import failed: {KAGGLE_API_ERROR}")
     api = KaggleApi()
     api.authenticate()
     return api
