@@ -27,7 +27,8 @@
   "orel1986/santa-2026-verified-frontier-programs": "",
   "hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs": "",
   "raunakdey07/santa-2026-solver": "",
-  "firefir/santa-2026-verified-frontier-125235": ""
+  "firefir/santa-2026-verified-frontier-125235": "",
+  "zhurunda/santa-2026-verified-frontier-programs": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -50,7 +51,11 @@
   "aptologia/prima-piso-alto-santa-marta-co-2026-11",
   "aptologia/prima-parqueadero-santa-marta-co-2026-11",
   "aptologia/precio-justo-santa-marta-co-2026-11",
-  "aptologia/venta-m2-antiguedad-santa-marta-co-2026-11"
+  "aptologia/venta-m2-antiguedad-santa-marta-co-2026-11",
+  "alexahern/santa-2026-bench-v5",
+  "aptologia/administracion-santa-marta-co-2026-11",
+  "aptologia/prima-mascotas-santa-marta-co-2026-11",
+  "adityasureshgithub/digital-extremism-detection-curated-dataset"
  ],
- "last_submitted": 125235
+ "last_submitted": 125230
 }
