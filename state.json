@@ -1,5 +1,4 @@
 {
- "last_submitted": 125254,
  "white": {
   "ishankarnick/santa-2026-frontier-programs": "",
   "mahdiseddigh/santa-2026-submission-harvest": "",
@@ -27,7 +26,8 @@
   "orel1986/santa-2026-merged-verified-frontier-programs": "",
   "orel1986/santa-2026-verified-frontier-programs": "",
   "hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs": "",
-  "raunakdey07/santa-2026-solver": ""
+  "raunakdey07/santa-2026-solver": "",
+  "firefir/santa-2026-verified-frontier-125235": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -42,6 +42,15 @@
   "davidgemioperedo/bolivia-usd-exchange-rates-banks-bcb-and-parallel",
   "pedrohenriquelui/pdnet-ids26-v2",
   "orel1986/santa-2026-gap-atlas-replay-validator",
-  "orel1986/kaggle-competition-leaderboard-history-nov-2026"
- ]
+  "orel1986/kaggle-competition-leaderboard-history-nov-2026",
+  "aptologia/bajas-precio-arriendo-santa-marta-co-2026-11",
+  "aptologia/prima-amoblado-santa-marta-co-2026-11",
+  "aptologia/indice-arriendo-santa-marta-co-2026-11",
+  "aptologia/rankings-barrios-santa-marta-co-2026-11",
+  "aptologia/prima-piso-alto-santa-marta-co-2026-11",
+  "aptologia/prima-parqueadero-santa-marta-co-2026-11",
+  "aptologia/precio-justo-santa-marta-co-2026-11",
+  "aptologia/venta-m2-antiguedad-santa-marta-co-2026-11"
+ ],
+ "last_submitted": 125235
 }
