@@ -28,7 +28,11 @@
   "hanifnoerrofiq/santa-2026-elf-calculator-peephole-programs": "",
   "raunakdey07/santa-2026-solver": "",
   "firefir/santa-2026-verified-frontier-125235": "",
-  "zhurunda/santa-2026-verified-frontier-programs": ""
+  "zhurunda/santa-2026-verified-frontier-programs": "",
+  "kindasomethin/santa-2026-exact-portfolio-checkpoints": "",
+  "harishgnanaprakasam/santa-2026-competition-dataset": "",
+  "amersacirovic/santa-2026-verified-merge-125229": "",
+  "joeqrq/santa-2026-regwall-audit": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -55,7 +59,20 @@
   "alexahern/santa-2026-bench-v5",
   "aptologia/administracion-santa-marta-co-2026-11",
   "aptologia/prima-mascotas-santa-marta-co-2026-11",
-  "adityasureshgithub/digital-extremism-detection-curated-dataset"
+  "adityasureshgithub/digital-extremism-detection-curated-dataset",
+  "haileycheng/kaggle-final-leaderboards",
+  "aptologia/rank-barrios-estrato-6-mas-b-santa-marta-co-2026-1",
+  "aptologia/rank-barrios-estrato-3-mas-b-santa-marta-co-2026-1",
+  "aptologia/rank-barrios-pet-friendly-santa-marta-co-2026-11",
+  "aptologia/rank-barrios-para-familias-santa-marta-co-2026-11",
+  "aptologia/rank-apartaestudios-mas-bara-santa-marta-co-2026-1",
+  "aptologia/rank-mejores-barrios-para-in-santa-marta-co-2026-1",
+  "aptologia/rank-barrios-mas-caros-para--santa-marta-co-2026-1",
+  "aptologia/rank-barrios-mas-baratos-par-santa-marta-co-2026-1",
+  "aptologia/rank-mejores-barrios-para-vi-santa-marta-co-2026-1",
+  "aptologia/prima-balcon-santa-marta-co-2026-11",
+  "aptologia/arriendo-m2-tamano-santa-marta-co-2026-11",
+  "aptologia/bajas-precio-venta-santa-marta-co-2026-11"
  ],
- "last_submitted": 125230
+ "last_submitted": 125222
 }
