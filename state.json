@@ -38,7 +38,22 @@
   "johntaylorai/santa-2026-gpu-io": "",
   "prvsiyan/santa-is-not-happy-programs": "",
   "danielbay1703/santa-2026-engines": "",
-  "jiaoyouzhang/santa-2026": ""
+  "jiaoyouzhang/santa-2026": "",
+  "mateusmarquesdosreis/santa-2026-frontier-merge-125127": "",
+  "zhurunda/santa-2026-register-wall-audit": "",
+  "eshaalnmalik/santa-2026-elf-calculator-9-7k-practice-puzzles": "",
+  "jeminm/santa-2026-elf-calculator-13-shorter-programs": "",
+  "pablodiegoo/santa-2026-puzzle-structure-atlas": "",
+  "farshidamira/opprime-dataset": "",
+  "aadigupta7686/santa-2026-verified-programs-127360": "",
+  "farshidamira/santa-2026-share": "",
+  "rosswade/santa-2026-elf-calculator-proved": "",
+  "omprakashpy/santa-2026-elf-calculator-127841": "",
+  "pardheev/santa-2026-elf-calculator-132997": "",
+  "josecoronel/santa-2026-elf-calculator-research-toolkit": "",
+  "coltondowning/the-elf-calculator-atlas": "",
+  "sidhaarthshree/santa-2026-own-solver-programs": "",
+  "kmmmvs/santa-2026-improver-programs": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -89,7 +104,30 @@
   "aptologia/venta-m2-casa-santa-marta-co-2026-11",
   "aptologia/venta-m2-apartamento-santa-marta-co-2026-11",
   "prevailingwagedata/prevailing-wage-rates-by-county-ca-and-wa-2026",
-  "santiagozazo/santa-2026-elf-calculator-ssa-dag-toolkit"
+  "santiagozazo/santa-2026-elf-calculator-ssa-dag-toolkit",
+  "nevska/santa-2026-explorer-files",
+  "skarin/squares-in-squares-certified-santa-guide",
+  "yunshangwu/santa-2026-elf-calculator-program-lengths",
+  "jackgong/santa-2026-synthetic-elf-puzzles"
  ],
- "last_submitted": 125162
+ "kernels_white": {
+  "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125117": "",
+  "jinusun/santa-2026-lb-125-117-register-wall-atlas": "",
+  "dennis6886/santa-2026-132391-step-public-baseline": "",
+  "zhurunda/santa-2026-register-wall-live-range-atlas": "",
+  "zhurunda/santa-2026-verified-frontier-cf-audit": "",
+  "eldlabl0/elf-calculato-structural-analysis": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-117": "",
+  "hillsidecollective/hillside-open-frontier-verified": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-119": "",
+  "farshidamira/opprime-six-public-programs-in-1-place": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-125-119": ""
+ },
+ "kernels_block": [
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
+  "alexchilton/rudolph-the-red-nosed-register-allocator",
+  "mateusmarquesdosreis/santa-2026-anatomy-of-the-1-000-puzzles"
+ ],
+ "last_submitted": 125117
 }
