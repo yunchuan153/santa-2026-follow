@@ -137,13 +137,23 @@
   "hyzentech/santa-2026-elf-calculator-replay": "",
   "jakiduy/santa-2026-sota-portfolio-merge-lb-125-111": "",
   "avazaku/elf-calc-live-range-compactor": "",
-  "evgendvorkin/santa-2026-inside-the-elf-s-calculator": ""
+  "evgendvorkin/santa-2026-inside-the-elf-s-calculator": "",
+  "ozertuu/santa-2026-multi-engine-frontier-lb-127-305": "",
+  "ozertuu/santa-2026-verified-frontier-lb-125-178": "",
+  "asteriospanoras/santa-2026-10-hours-made-61-of-the-savings": "",
+  "konbu17/santa-2026-wider-dictionary-portfolio-163k": "",
+  "royalacecat/santa-2026-public-frontier-score-127-359": "",
+  "goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-132-256": "",
+  "bikrambasnet1/santa-2026-arithmetic-graph-rewrites": "",
+  "goodpjw2008/santa-2026-source-aware-frontier-lb-130-841": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
   "alexchilton/rudolph-the-red-nosed-register-allocator",
   "mateusmarquesdosreis/santa-2026-anatomy-of-the-1-000-puzzles",
-  "boruikang/santa-2026-live-leaderboard-and-baseline-intel"
+  "boruikang/santa-2026-live-leaderboard-and-baseline-intel",
+  "asteriospanoras/santa-2026-best-public-score-dataset-fails",
+  "asteriospanoras/santa-2026-best-public-score-a-gift-per-run"
  ],
  "last_submitted": 125108
 }
