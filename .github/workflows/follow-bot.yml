@@ -27,6 +27,7 @@ jobs:
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          PRIVATE_VAULT_GZB64: ${{ secrets.PRIVATE_VAULT_GZB64 }}
           AUTO_SUBMIT: "1"
         run: python follow_auto.py
       - name: commit changes
