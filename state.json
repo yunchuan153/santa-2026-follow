@@ -108,7 +108,8 @@
   "nevska/santa-2026-explorer-files",
   "skarin/squares-in-squares-certified-santa-guide",
   "yunshangwu/santa-2026-elf-calculator-program-lengths",
-  "jackgong/santa-2026-synthetic-elf-puzzles"
+  "jackgong/santa-2026-synthetic-elf-puzzles",
+  "boruikang/santa-2026-leaderboard-and-baseline-intel"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -122,12 +123,27 @@
   "hillsidecollective/hillside-open-frontier-verified": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-119": "",
   "farshidamira/opprime-six-public-programs-in-1-place": "",
-  "viktorbarbarich/search-animated-in-3blue1brown-style-125-119": ""
+  "viktorbarbarich/search-animated-in-3blue1brown-style-125-119": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-108": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-108": "",
+  "sharad9369/santa-2026-v71-base-fork-triwalk-lb-125-109": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125109": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-125-109": "",
+  "mahdiseddigh/santa-2026-public-submission-merger": "",
+  "jinusun/santa-2026-lb-125-109-register-wall-atlas": "",
+  "mzishran/santa-2026-verified-frontier-rewrites": "",
+  "lucifer19/santa-2026-the-elf-calculator-x-ray": "",
+  "raunakdey07/santa-2026-elf-calculator-125-110": "",
+  "hyzentech/santa-2026-elf-calculator-replay": "",
+  "jakiduy/santa-2026-sota-portfolio-merge-lb-125-111": "",
+  "avazaku/elf-calc-live-range-compactor": "",
+  "evgendvorkin/santa-2026-inside-the-elf-s-calculator": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
   "alexchilton/rudolph-the-red-nosed-register-allocator",
-  "mateusmarquesdosreis/santa-2026-anatomy-of-the-1-000-puzzles"
+  "mateusmarquesdosreis/santa-2026-anatomy-of-the-1-000-puzzles",
+  "boruikang/santa-2026-live-leaderboard-and-baseline-intel"
  ],
- "last_submitted": 125117
+ "last_submitted": 125108
 }
