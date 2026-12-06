@@ -109,7 +109,8 @@
   "skarin/squares-in-squares-certified-santa-guide",
   "yunshangwu/santa-2026-elf-calculator-program-lengths",
   "jackgong/santa-2026-synthetic-elf-puzzles",
-  "boruikang/santa-2026-leaderboard-and-baseline-intel"
+  "boruikang/santa-2026-leaderboard-and-baseline-intel",
+  "specstream/brazil-santa-catarina-cnpj-companies-2026"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -145,7 +146,21 @@
   "royalacecat/santa-2026-public-frontier-score-127-359": "",
   "goodpjw2008/santa-2026-lns-cp-sat-recombine-lb-132-256": "",
   "bikrambasnet1/santa-2026-arithmetic-graph-rewrites": "",
-  "goodpjw2008/santa-2026-source-aware-frontier-lb-130-841": ""
+  "goodpjw2008/santa-2026-source-aware-frontier-lb-130-841": "",
+  "ranjeet258/santa-2026-deep-restarts": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-095": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-095": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-095": "",
+  "ranjeet258/santa-2026-targeted-program-search": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-095": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125096": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-125-096": "",
+  "jinusun/santa-2026-lb-125-096-register-wall-atlas": "",
+  "junmiaotiao/santa2026-elf-calculator": "",
+  "anjithsingh7/santa-2026-every-step-counts": "",
+  "muhakabartay/santa-2026-strict-verifier-public-merge-anatomy": "",
+  "monya1/santa-2026-bit-budget-gcd-tight-headroom-audit": "",
+  "mzishran/santa-2026-portfolio-merge-suffix-rewrites": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -153,7 +168,8 @@
   "mateusmarquesdosreis/santa-2026-anatomy-of-the-1-000-puzzles",
   "boruikang/santa-2026-live-leaderboard-and-baseline-intel",
   "asteriospanoras/santa-2026-best-public-score-dataset-fails",
-  "asteriospanoras/santa-2026-best-public-score-a-gift-per-run"
+  "asteriospanoras/santa-2026-best-public-score-a-gift-per-run",
+  "zlindsey/register-allocation-for-meat-brains-part-1"
  ],
- "last_submitted": 125108
+ "last_submitted": 125095
 }
