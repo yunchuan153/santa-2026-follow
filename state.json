@@ -110,7 +110,8 @@
   "yunshangwu/santa-2026-elf-calculator-program-lengths",
   "jackgong/santa-2026-synthetic-elf-puzzles",
   "boruikang/santa-2026-leaderboard-and-baseline-intel",
-  "specstream/brazil-santa-catarina-cnpj-companies-2026"
+  "specstream/brazil-santa-catarina-cnpj-companies-2026",
+  "erppro/nfs-e-emissor-nacional-nos-5-570-municpios"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -160,7 +161,16 @@
   "anjithsingh7/santa-2026-every-step-counts": "",
   "muhakabartay/santa-2026-strict-verifier-public-merge-anatomy": "",
   "monya1/santa-2026-bit-budget-gcd-tight-headroom-audit": "",
-  "mzishran/santa-2026-portfolio-merge-suffix-rewrites": ""
+  "mzishran/santa-2026-portfolio-merge-suffix-rewrites": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125076": "",
+  "sharad9369/santa-2026-v72-base-fork": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-076": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-076": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-077": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-077": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-125-080": "",
+  "jinusun/santa-2026-lb-125-088-register-wall-atlas": "",
+  "ranjeet258/santa-2026-verified-125093": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -169,7 +179,9 @@
   "boruikang/santa-2026-live-leaderboard-and-baseline-intel",
   "asteriospanoras/santa-2026-best-public-score-dataset-fails",
   "asteriospanoras/santa-2026-best-public-score-a-gift-per-run",
-  "zlindsey/register-allocation-for-meat-brains-part-1"
+  "zlindsey/register-allocation-for-meat-brains-part-1",
+  "prvsiyan/santa-is-not-happy",
+  "navneetprabhat/santa-2026-beam-dictionary-explained"
  ],
- "last_submitted": 125095
+ "last_submitted": 125076
 }
