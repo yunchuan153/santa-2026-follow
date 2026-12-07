@@ -173,7 +173,19 @@
   "ranjeet258/santa-2026-verified-125093": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-125-076": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-076": "",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-076": ""
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-076": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-065": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-065": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125068": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-067": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-067": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-125-067": "",
+  "ghazarosbarseghyan91/santa-2026-verified-merge": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-125-068": "",
+  "amanatar/santa-2026-fast-validator-eda-sota-baseline": "",
+  "raunakdey07/santa-2026-elf-calculator-125-069": "",
+  "jakiduy/santa-2026-sota-portfolio-merge-lb-125-074": "",
+  "baobot26/santa2026-baseline-register-pool": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -185,7 +197,8 @@
   "zlindsey/register-allocation-for-meat-brains-part-1",
   "prvsiyan/santa-is-not-happy",
   "navneetprabhat/santa-2026-beam-dictionary-explained",
-  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-075"
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-075",
+  "buledi/fitting-scored-0450-and-scored-0774"
  ],
- "last_submitted": 125076
+ "last_submitted": 125065
 }
