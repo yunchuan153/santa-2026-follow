@@ -231,7 +231,10 @@
   "dionysuscamus/santa-125-058-sefa-beam-dict-copy": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-125-058": "",
   "boruikang/santa-2026-live-intel-frontier-lb-125-058": "",
-  "ozertuu/santa-2026-sota-portfolio-lb-125-058": ""
+  "ozertuu/santa-2026-sota-portfolio-lb-125-058": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-057": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-057": "",
+  "mohammedhasanabdulla/santa-2026-triwalk-runner-shards-checkpoints": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -252,5 +255,5 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-058",
   "mohammedhasanabdulla/santa-2026-hidden-bases-missing-in-518-puzzles"
  ],
- "last_submitted": 125058
+ "last_submitted": 125057
 }
