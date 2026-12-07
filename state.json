@@ -55,7 +55,8 @@
   "sidhaarthshree/santa-2026-own-solver-programs": "",
   "kmmmvs/santa-2026-improver-programs": "",
   "monya1/santa-2026-frontier-125058": "",
-  "santiagozazo/santa-2026-exact-ssa-dag-peephole-compactor-output": ""
+  "santiagozazo/santa-2026-exact-ssa-dag-peephole-compactor-output": "",
+  "eldlabl0/santa-2026-127574-baseline": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -281,7 +282,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-047": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-047": "",
   "ozertuu/santa-2026-sota-portfolio-lb-125-047": "",
-  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-047": ""
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-047": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125048": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
