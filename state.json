@@ -205,7 +205,10 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-063": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-063": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-125-063": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-125-063": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-125-063": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-061": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-061": "",
+  "xinzex/santa-2026-cross-cone-cascade-lb-125-061": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -221,5 +224,5 @@
   "buledi/fitting-scored-0450-and-scored-0774",
   "yashanathaniel/santa-2026-breaking-the-48-reg-wall-gpu-d2-d2"
  ],
- "last_submitted": 125063
+ "last_submitted": 125061
 }
