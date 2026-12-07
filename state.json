@@ -56,7 +56,8 @@
   "kmmmvs/santa-2026-improver-programs": "",
   "monya1/santa-2026-frontier-125058": "",
   "santiagozazo/santa-2026-exact-ssa-dag-peephole-compactor-output": "",
-  "eldlabl0/santa-2026-127574-baseline": ""
+  "eldlabl0/santa-2026-127574-baseline": "",
+  "eldlabl0/santa-likes-elfs-solutions": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -283,7 +284,14 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-047": "",
   "ozertuu/santa-2026-sota-portfolio-lb-125-047": "",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-047": "",
-  "kindasomethin/santa-2026-exact-portfolio-frontier-125048": ""
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125048": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-045": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-046": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-046": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-125-046": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-045": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-125-046": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125047": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -311,5 +319,5 @@
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-049",
   "raunakdey07/santa-2026-elf-calculator-125-048"
  ],
- "last_submitted": 125047
+ "last_submitted": 125045
 }
