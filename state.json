@@ -234,7 +234,9 @@
   "ozertuu/santa-2026-sota-portfolio-lb-125-058": "",
   "ozertuu/santa-2026-sota-portfolio-lb-125-057": "",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-057": "",
-  "mohammedhasanabdulla/santa-2026-triwalk-runner-shards-checkpoints": ""
+  "mohammedhasanabdulla/santa-2026-triwalk-runner-shards-checkpoints": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-057": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-057": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -253,7 +255,8 @@
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-060",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-058",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-058",
-  "mohammedhasanabdulla/santa-2026-hidden-bases-missing-in-518-puzzles"
+  "mohammedhasanabdulla/santa-2026-hidden-bases-missing-in-518-puzzles",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-056"
  ],
  "last_submitted": 125057
 }
