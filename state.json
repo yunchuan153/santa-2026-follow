@@ -214,7 +214,11 @@
   "viktorbarbarich/search-animated-in-3blue1brown-style-125-061": "",
   "boruikang/santa-2026-live-intel-frontier-lb-125-061": "",
   "raunakdey07/santa-2026-elf-calculator-125-061": "",
-  "kindasomethin/santa-2026-exact-portfolio-frontier-125061": ""
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125061": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-060": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-060": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-060": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-125-060": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -232,5 +236,5 @@
   "chenshiyo/santa-2026-a-target-s-cost-bank-nudge-ceiling",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-060"
  ],
- "last_submitted": 125061
+ "last_submitted": 125060
 }
