@@ -433,7 +433,13 @@
   "ozertuu/santa-2026-sota-portfolio-lb-125-011": "",
   "gamerdsinghvi/santa-2026-125011": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-012": "",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-012": ""
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-012": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-125-009": "",
+  "jinusun/santa-2026-lb-125-010-register-wall-atlas": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-010": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-010": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-010": "",
+  "sid0sid/santa-2026-cf-chaitin-briggs-ml-baseline": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -476,5 +482,5 @@
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-024",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-013"
  ],
- "last_submitted": 125011
+ "last_submitted": 125009
 }
