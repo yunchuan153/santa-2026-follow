@@ -58,7 +58,8 @@
   "santiagozazo/santa-2026-exact-ssa-dag-peephole-compactor-output": "",
   "eldlabl0/santa-2026-127574-baseline": "",
   "eldlabl0/santa-likes-elfs-solutions": "",
-  "partridgezackariah/santa-2026-portfolio-submission-125042": ""
+  "partridgezackariah/santa-2026-portfolio-submission-125042": "",
+  "zijiexiong03/santa-2026-verified-baseline-programs": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -395,7 +396,10 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-024": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-024": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-125-024": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-125-024": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-125-024": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-023": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-023": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-023": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -437,5 +441,5 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-025",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-024"
  ],
- "last_submitted": 125024
+ "last_submitted": 125023
 }
