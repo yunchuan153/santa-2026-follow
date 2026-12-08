@@ -128,3 +128,6 @@ date_utc,source,total,delta,replaced,winners
 2026-12-08 15:30:52,submit,124997,-1,0,0
 2026-12-08 16:00:56,nb:goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-992,124992,5,3,3
 2026-12-08 16:01:00,submit,124992,-5,0,0
+2026-12-08 16:15:39,nb:sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-991,124991,1,1,1
+2026-12-08 16:15:41,nb:goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-991,124990,1,1,1
+2026-12-08 16:15:46,submit,124990,-2,0,0
