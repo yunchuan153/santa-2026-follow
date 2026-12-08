@@ -446,7 +446,12 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-009": "",
   "boruikang/santa-2026-live-intel-frontier-lb-125-009": "",
   "ozertuu/santa-2026-sota-portfolio-lb-125-009": "",
-  "gamerdsinghvi/santa-2026-125009": ""
+  "gamerdsinghvi/santa-2026-125009": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing": "",
+  "jinusun/santa-2026-lb-125-006-register-wall-atlas": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-007": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-007": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-125-006": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -489,5 +494,5 @@
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-024",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-013"
  ],
- "last_submitted": 125009
+ "last_submitted": 125006
 }
