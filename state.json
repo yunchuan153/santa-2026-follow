@@ -328,7 +328,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-038": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-038": "",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-038": "",
-  "kindasomethin/santa-2026-exact-portfolio-frontier-125039": ""
+  "kindasomethin/santa-2026-exact-portfolio-frontier-125039": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-037": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -355,7 +356,10 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-050",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-049",
   "raunakdey07/santa-2026-elf-calculator-125-048",
-  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-042"
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-042",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-037",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-037",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-037"
  ],
- "last_submitted": 125038
+ "last_submitted": 125037
 }
