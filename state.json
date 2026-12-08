@@ -425,7 +425,10 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-013": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-013": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-125-013": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-125-013": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-125-013": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-125-012": "",
+  "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-012": "",
+  "jinusun/santa-2026-lb-125-013-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -468,5 +471,5 @@
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-024",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-013"
  ],
- "last_submitted": 125013
+ "last_submitted": 125012
 }
