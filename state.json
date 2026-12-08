@@ -63,7 +63,8 @@
   "gamerdsinghvi/santa-2026-125020-programs": "",
   "sid0sid/santa-2026-slp-ml-np-features-and-baselines": "",
   "sid0sid/santa-2026-portfolio-125029-checkpoint": "",
-  "leoprovorov/santa-2026-ice-and-fire-programs": ""
+  "leoprovorov/santa-2026-ice-and-fire-programs": "",
+  "sid0sid/santa-2026-elf-frontier-solver": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -512,7 +513,12 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-967": "",
   "ozertuu/santa-2026-sota-portfolio-lb-124-966": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-967": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-967": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-967": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-964": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-965": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-965": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-965": "",
+  "jinusun/santa-2026-lb-124-966-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -574,5 +580,5 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-966",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-965"
  ],
- "last_submitted": 124966
+ "last_submitted": 124964
 }
