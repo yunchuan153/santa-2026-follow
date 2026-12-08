@@ -61,7 +61,8 @@
   "partridgezackariah/santa-2026-portfolio-submission-125042": "",
   "zijiexiong03/santa-2026-verified-baseline-programs": "",
   "gamerdsinghvi/santa-2026-125020-programs": "",
-  "sid0sid/santa-2026-slp-ml-np-features-and-baselines": ""
+  "sid0sid/santa-2026-slp-ml-np-features-and-baselines": "",
+  "sid0sid/santa-2026-portfolio-125029-checkpoint": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -451,7 +452,11 @@
   "jinusun/santa-2026-lb-125-006-register-wall-atlas": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-007": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-007": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-125-006": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-125-006": "",
+  "sid0sid/santa-2026-portfolio-optimizer": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-125-004": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-125-004": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-125-004": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -494,5 +499,5 @@
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-024",
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-013"
  ],
- "last_submitted": 125006
+ "last_submitted": 125004
 }
