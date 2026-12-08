@@ -570,7 +570,9 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-953": "",
   "ozertuu/santa-2026-sota-portfolio-lb-124-953": "",
   "jinusun/santa-2026-lb-124-954-register-wall-atlas": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-953": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-953": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-952": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-952": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -635,5 +637,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-955",
   "jinusun/santa-2026-lb-124-956-register-wall-atlas"
  ],
- "last_submitted": 124953
+ "last_submitted": 124952
 }
