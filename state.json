@@ -478,7 +478,10 @@
   "leoprovorov/a-song-of-ice-and-fire-final-update": "",
   "boruikang/santa-2026-live-intel-frontier-lb-125-000": "",
   "jinusun/santa-2026-lb-125-000-register-wall-atlas": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-997": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-997": "",
+  "leoprovorov/a-song-of-ice-and-fire": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-997": "",
+  "jinusun/santa-2026-lb-124-997-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -528,7 +531,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-998",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-998",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-997",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-997"
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-997",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-996"
  ],
  "last_submitted": 124997
 }
