@@ -651,7 +651,10 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-931": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-931": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-931": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-930": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-930": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-929": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-930": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-930": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -725,7 +728,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-933",
   "mrm0op/notebookd1d2139672",
   "nudhanasarutipaisan/santa-2026-elf-calculator",
-  "kaunghsethein/santa-2026-exam-replay-and-puzzle-analysis"
+  "kaunghsethein/santa-2026-exam-replay-and-puzzle-analysis",
+  "sittiponpimparat/santa-2026-greedy-solver-and-verified-merge"
  ],
- "last_submitted": 124930
+ "last_submitted": 124929
 }
