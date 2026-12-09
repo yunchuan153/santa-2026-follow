@@ -599,7 +599,9 @@
   "dionysuscamus/santa-124-947-deep-rebuild-copy": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-947": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-946": "",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-946": ""
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-946": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-945": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-945": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -668,5 +670,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-948",
   "ozertuu/santa-2026-sota-portfolio-lb-124-946"
  ],
- "last_submitted": 124946
+ "last_submitted": 124945
 }
