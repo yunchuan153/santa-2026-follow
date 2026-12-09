@@ -642,7 +642,10 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-932": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-933": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-933": "",
-  "kindasomethin/santa-2026-exact-portfolio-frontier-124933": ""
+  "kindasomethin/santa-2026-exact-portfolio-frontier-124933": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-931": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-932": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-932": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -713,7 +716,8 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-938",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-933",
   "sid0sid/santa-2026-r-ggplot2-bio-slp-analysis",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-933"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-933",
+  "mrm0op/notebookd1d2139672"
  ],
- "last_submitted": 124932
+ "last_submitted": 124931
 }
