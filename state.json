@@ -739,7 +739,8 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-909": "",
   "jinusun/santa-2026-lb-124-910-register-wall-atlas": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-910": "",
-  "sudheeshsingh/santa-2026-fast-48-reg-compactor-lb-124-918": ""
+  "sudheeshsingh/santa-2026-fast-48-reg-compactor-lb-124-918": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-124916": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -823,7 +824,8 @@
   "kaunghsethein/santa-2026-joint-target-search",
   "kaunghsethein/santa-2026-isa-exam-code",
   "punkharb/santa-2026-elf-calculator-exam-run",
-  "jinusun/santa-2026-lb-124-917-register-wall-atlas"
+  "jinusun/santa-2026-lb-124-917-register-wall-atlas",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-908"
  ],
  "last_submitted": 124909
 }
