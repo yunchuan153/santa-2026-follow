@@ -689,7 +689,11 @@
   "raunakdey07/santa-2026-elf-calculator-124-924": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-923": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-923": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-923": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-923": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-922": "",
+  "kindasomethin/santa-2026-exact-portfolio-frontier-124923": "",
+  "jinusun/santa-2026-lb-124-923-register-wall-atlas": "",
+  "leoprovorov/fable-astra-play-arc-3-memory-harness": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -773,5 +777,5 @@
   "kaunghsethein/santa-2026-joint-target-search",
   "kaunghsethein/santa-2026-isa-exam-code"
  ],
- "last_submitted": 124923
+ "last_submitted": 124922
 }
