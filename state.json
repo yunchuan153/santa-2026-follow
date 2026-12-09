@@ -64,7 +64,8 @@
   "sid0sid/santa-2026-slp-ml-np-features-and-baselines": "",
   "sid0sid/santa-2026-portfolio-125029-checkpoint": "",
   "leoprovorov/santa-2026-ice-and-fire-programs": "",
-  "sid0sid/santa-2026-elf-frontier-solver": ""
+  "sid0sid/santa-2026-elf-frontier-solver": "",
+  "deepios/santa-2026-verified-frontier-124849": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -787,7 +788,10 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-901": "",
   "ozertuu/santa-2026-sota-portfolio-lb-124-900": "",
   "jinusun/santa-2026-lb-124-900-register-wall-atlas": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-900": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-900": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-848": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-900": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-900": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -878,5 +882,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-904",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-903"
  ],
- "last_submitted": 124900
+ "last_submitted": 124848
 }
