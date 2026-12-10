@@ -65,7 +65,8 @@
   "sid0sid/santa-2026-portfolio-125029-checkpoint": "",
   "leoprovorov/santa-2026-ice-and-fire-programs": "",
   "sid0sid/santa-2026-elf-frontier-solver": "",
-  "deepios/santa-2026-verified-frontier-124849": ""
+  "deepios/santa-2026-verified-frontier-124849": "",
+  "wyhgoodjob/santa-2026-verified-delta-programs": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -943,7 +944,10 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-846",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-842",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-839",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-838"
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-838",
+  "jakubpanocha/notebook2859d9e180",
+  "wyhgoodjob/santa-2026-delta-report",
+  "duyttdstudio/santa-2026-puzzle-explorer-verifier"
  ],
- "last_submitted": 124838
+ "last_submitted": 124834
 }
