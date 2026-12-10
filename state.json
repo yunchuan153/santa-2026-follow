@@ -130,7 +130,8 @@
   "coltondowning/kaggle-medal-cut-drift",
   "aptologia/estudios-vivienda-mexico-2026-12",
   "aptologia/estudios-vivienda-paraguay-2026-12",
-  "aptologia/estudios-vivienda-brasil-2026-12"
+  "aptologia/estudios-vivienda-brasil-2026-12",
+  "aptologia/estudios-vivienda-bolivia-2026-12"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -1030,7 +1031,8 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-827",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-826",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-811",
-  "ozertuu/santa-2026-sota-portfolio-lb-124-810"
+  "ozertuu/santa-2026-sota-portfolio-lb-124-810",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-809"
  ],
  "last_submitted": 124810
 }
