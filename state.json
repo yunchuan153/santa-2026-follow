@@ -950,7 +950,10 @@
   "pasha883/santa-2026-shared-hub-eviction-atlas-lb-124801": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-808": "",
   "pasha883/santa-2026-shared-hub-eviction-atlas-lb-124800": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-799": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-799": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-799": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-799": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-799": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1052,7 +1055,8 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-826",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-811",
   "ozertuu/santa-2026-sota-portfolio-lb-124-810",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-809"
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-809",
+  "eldlabl0/santa-likes-elfs-124-799"
  ],
  "last_submitted": 124799
 }
