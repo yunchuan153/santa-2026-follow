@@ -127,7 +127,8 @@
   "specstream/brazil-santa-catarina-cnpj-companies-2026",
   "erppro/nfs-e-emissor-nacional-nos-5-570-municpios",
   "kmmmvs/santa-2026-race-history",
-  "coltondowning/kaggle-medal-cut-drift"
+  "coltondowning/kaggle-medal-cut-drift",
+  "aptologia/estudios-vivienda-mexico-2026-12"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -897,7 +898,8 @@
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-818": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-818": "",
   "godofthunder2407/santa26-beyond-binary-optimizing-arithmetic": "",
-  "godofthunder2407/santa-2026-arithmetic-program-optimization": ""
+  "godofthunder2407/santa-2026-arithmetic-program-optimization": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-817": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -998,5 +1000,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-827",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-826"
  ],
- "last_submitted": 124818
+ "last_submitted": 124817
 }
