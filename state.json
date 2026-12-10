@@ -876,7 +876,10 @@
   "dennis6886/santa-2026-public-program-portfolio": "",
   "ozertuu/santa-2026-sota-portfolio-lb-124-825": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-825": "",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-825": ""
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-825": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-825": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-824": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-825": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -977,5 +980,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-827",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-826"
  ],
- "last_submitted": 124825
+ "last_submitted": 124824
 }
