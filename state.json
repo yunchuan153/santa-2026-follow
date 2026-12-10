@@ -128,7 +128,8 @@
   "erppro/nfs-e-emissor-nacional-nos-5-570-municpios",
   "kmmmvs/santa-2026-race-history",
   "coltondowning/kaggle-medal-cut-drift",
-  "aptologia/estudios-vivienda-mexico-2026-12"
+  "aptologia/estudios-vivienda-mexico-2026-12",
+  "aptologia/estudios-vivienda-paraguay-2026-12"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -902,7 +903,9 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-817": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-817": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-817": "",
-  "ozertuu/santa-2026-sota-portfolio-lb-124-817": ""
+  "ozertuu/santa-2026-sota-portfolio-lb-124-817": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-816": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-816": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1003,5 +1006,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-827",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-826"
  ],
- "last_submitted": 124817
+ "last_submitted": 124816
 }
