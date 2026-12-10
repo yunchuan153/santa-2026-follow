@@ -831,7 +831,11 @@
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-842": "",
   "ozertuu/santa-2026-sota-portfolio-lb-124-841": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-841": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-842": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-842": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-840": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-841": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-840": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-841": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -925,5 +929,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-846",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-842"
  ],
- "last_submitted": 124841
+ "last_submitted": 124840
 }
