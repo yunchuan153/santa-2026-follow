@@ -129,7 +129,8 @@
   "kmmmvs/santa-2026-race-history",
   "coltondowning/kaggle-medal-cut-drift",
   "aptologia/estudios-vivienda-mexico-2026-12",
-  "aptologia/estudios-vivienda-paraguay-2026-12"
+  "aptologia/estudios-vivienda-paraguay-2026-12",
+  "aptologia/estudios-vivienda-brasil-2026-12"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -927,7 +928,8 @@
   "boruikang/santa-2026-live-intel-frontier-lb-124-813": "",
   "kuantumknight/santa-2026-elf-calculator-search-notes-124811": "",
   "ozertuu/santa-2026-sota-portfolio-lb-124-811": "",
-  "jakiduy/santa-2026-sota-portfolio-merge-lb-124-813": ""
+  "jakiduy/santa-2026-sota-portfolio-merge-lb-124-813": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-810": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1027,7 +1029,8 @@
   "duyttdstudio/santa-2026-puzzle-explorer-verifier",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-827",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-826",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-811"
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-811",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-810"
  ],
- "last_submitted": 124811
+ "last_submitted": 124810
 }
