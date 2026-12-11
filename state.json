@@ -132,7 +132,8 @@
   "aptologia/estudios-vivienda-mexico-2026-12",
   "aptologia/estudios-vivienda-paraguay-2026-12",
   "aptologia/estudios-vivienda-brasil-2026-12",
-  "aptologia/estudios-vivienda-bolivia-2026-12"
+  "aptologia/estudios-vivienda-bolivia-2026-12",
+  "alexahern/santa-2026-bound-paper-v7"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
