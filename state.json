@@ -1021,7 +1021,9 @@
   "sharad9369/santa-2026-v77-base-fork": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-787": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-787": "",
-  "sharad9369/santa-2026-v77-rudolph-fork": ""
+  "sharad9369/santa-2026-v77-rudolph-fork": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-786": "",
+  "raunakdey07/santa-2026-elf-calculator-124-787": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1130,7 +1132,8 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-796",
   "ozertuu/santa-2026-sota-portfolio-lb-124-795",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-794",
-  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-787"
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-787",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-786"
  ],
- "last_submitted": 124787
+ "last_submitted": 124786
 }
