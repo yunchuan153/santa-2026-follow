@@ -1052,7 +1052,10 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-783": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-783": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-783": "",
-  "jinusun/santa-2026-lb-124-783-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-783-register-wall-atlas": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-782": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-782": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-782": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1165,7 +1168,8 @@
   "ozertuu/santa-2026-sota-portfolio-lb-124-786",
   "katojowash/notebook5c35de4f1b",
   "jinusun/santa-2026-lb-124-784-register-wall-atlas",
-  "timothyjneale/equal-scores-different-arithmetic"
+  "timothyjneale/equal-scores-different-arithmetic",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-782"
  ],
- "last_submitted": 124783
+ "last_submitted": 124782
 }
