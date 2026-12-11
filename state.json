@@ -133,7 +133,8 @@
   "aptologia/estudios-vivienda-paraguay-2026-12",
   "aptologia/estudios-vivienda-brasil-2026-12",
   "aptologia/estudios-vivienda-bolivia-2026-12",
-  "alexahern/santa-2026-bound-paper-v7"
+  "alexahern/santa-2026-bound-paper-v7",
+  "omralinovtllama/santa-2026-frontier-lineage-log"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -1012,7 +1013,11 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-788": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-788": "",
   "ozertuu/santa-2026-sota-portfolio-lb-124-788": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-788": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-788": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-787": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-787": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-787": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-787": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1122,5 +1127,5 @@
   "ozertuu/santa-2026-sota-portfolio-lb-124-795",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-794"
  ],
- "last_submitted": 124788
+ "last_submitted": 124787
 }
