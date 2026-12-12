@@ -69,7 +69,8 @@
   "wyhgoodjob/santa-2026-verified-delta-programs": "",
   "royalacecat/santa-2026-fusion-frontier-data": "",
   "ozertuu/santa-2026-sota-portfolio-programs": "",
-  "iit23039maskeensingh/santa-2026-solution": ""
+  "iit23039maskeensingh/santa-2026-solution": "",
+  "godofthunder2407/elfcalc-santa-2026-calculator": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -1123,7 +1124,12 @@
   "ozertuu/santa-2026-sota-portfolio-lb-124-772": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-772": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-772": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-772": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-772": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-771": "",
+  "jinusun/santa-2026-lb-124-771-register-wall-atlas": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-771": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-771": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-771": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1243,5 +1249,5 @@
   "kiyotomokuroda/santa-2026-a-lower-bound-of-33-323-operations",
   "kiyotomokuroda/santa-2026-proving-32-programs-are-shortest"
  ],
- "last_submitted": 124772
+ "last_submitted": 124771
 }
