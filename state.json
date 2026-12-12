@@ -1250,7 +1250,11 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-525": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-525": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-525": "",
-  "ozertuu/santa-2026-open-frontier-lb-124-525": ""
+  "ozertuu/santa-2026-open-frontier-lb-124-525": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-524": "",
+  "kirilltym/124-524-three-shortcuts-two-cpu-solvers": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-525": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-525": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1383,7 +1387,10 @@
   "kirilltym/124-529-exact-register-solver-proof-for-0450",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-528",
   "kirilltym/124-528-exact-register-solver-proof-for-0450",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-527"
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-527",
+  "ozertuu/santa-2026-open-frontier-lb-124-524",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-524",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-524"
  ],
- "last_submitted": 124525
+ "last_submitted": 124524
 }
