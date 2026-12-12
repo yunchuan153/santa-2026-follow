@@ -137,7 +137,8 @@
   "aptologia/estudios-vivienda-brasil-2026-12",
   "aptologia/estudios-vivienda-bolivia-2026-12",
   "alexahern/santa-2026-bound-paper-v7",
-  "omralinovtllama/santa-2026-frontier-lineage-log"
+  "omralinovtllama/santa-2026-frontier-lineage-log",
+  "pawekonrad/santa-2026-pawekonrad-lengths"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
