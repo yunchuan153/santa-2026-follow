@@ -1263,7 +1263,9 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-518": "",
   "ozertuu/santa-2026-open-frontier-lb-124-518": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-520": "",
-  "kirilltym/124-520-seven-shortcuts-and-a-hidden-square": ""
+  "kirilltym/124-520-seven-shortcuts-and-a-hidden-square": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-518": "",
+  "jinusun/santa-2026-lb-124-518-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1399,7 +1401,8 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-527",
   "ozertuu/santa-2026-open-frontier-lb-124-524",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-524",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-524"
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-524",
+  "kirilltym/124-518-find-a-shortcut-from-scratch-on-cpu"
  ],
  "last_submitted": 124518
 }
