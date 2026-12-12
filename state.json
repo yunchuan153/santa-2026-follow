@@ -1240,7 +1240,11 @@
   "jinusun/santa-2026-lb-124-528-register-wall-atlas": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-528": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-528": "",
-  "ozertuu/santa-2026-open-frontier-lb-124-528": ""
+  "ozertuu/santa-2026-open-frontier-lb-124-528": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-527": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-527": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-527": "",
+  "kirilltym/124-526-two-new-3-2-rebuilds-register-proof": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1372,7 +1376,8 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-530",
   "kirilltym/124-529-exact-register-solver-proof-for-0450",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-528",
-  "kirilltym/124-528-exact-register-solver-proof-for-0450"
+  "kirilltym/124-528-exact-register-solver-proof-for-0450",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-527"
  ],
- "last_submitted": 124528
+ "last_submitted": 124525
 }
