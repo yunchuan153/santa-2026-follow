@@ -1191,7 +1191,12 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-546": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-546": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-546": "",
-  "jinusun/santa-2026-lb-124-546-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-546-register-wall-atlas": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-545": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-545": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-545": "",
+  "raunakdey07/santa-2026-elf-calculator-124-546": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-545": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1314,5 +1319,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-767",
   "jinusun/santa-2026-lb-124-759-register-wall-atlas"
  ],
- "last_submitted": 124546
+ "last_submitted": 124545
 }
