@@ -1161,7 +1161,9 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-762": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-763": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-763": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-762": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-762": "",
+  "jayangupta00/santa-2026-exact-cpu-baselines": "",
+  "jinusun/santa-2026-lb-124-762-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
