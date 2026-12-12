@@ -1255,7 +1255,10 @@
   "kirilltym/124-524-three-shortcuts-two-cpu-solvers": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-525": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-525": "",
-  "jinusun/santa-2026-lb-124-524-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-524-register-wall-atlas": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-524": "",
+  "kirilltym/124-521-six-shortcuts-three-cpu-solvers": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-524": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1393,5 +1396,5 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-524",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-524"
  ],
- "last_submitted": 124524
+ "last_submitted": 124521
 }
