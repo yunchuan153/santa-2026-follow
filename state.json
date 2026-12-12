@@ -1112,7 +1112,8 @@
   "ozertuu/santa-2026-sota-portfolio-lb-124-774": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-774": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-775": "",
-  "jinusun/santa-2026-lb-124-774-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-774-register-wall-atlas": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-773": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1232,5 +1233,5 @@
   "kiyotomokuroda/santa-2026-a-lower-bound-of-33-323-operations",
   "kiyotomokuroda/santa-2026-proving-32-programs-are-shortest"
  ],
- "last_submitted": 124774
+ "last_submitted": 124773
 }
