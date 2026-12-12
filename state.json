@@ -1163,7 +1163,8 @@
   "boruikang/santa-2026-live-intel-frontier-lb-124-763": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-762": "",
   "jayangupta00/santa-2026-exact-cpu-baselines": "",
-  "jinusun/santa-2026-lb-124-762-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-762-register-wall-atlas": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-761": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1285,5 +1286,5 @@
   "jinusun/santa-2026-lb-124-768-register-wall-atlas",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-767"
  ],
- "last_submitted": 124762
+ "last_submitted": 124761
 }
