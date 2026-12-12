@@ -1196,7 +1196,12 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-545": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-545": "",
   "raunakdey07/santa-2026-elf-calculator-124-546": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-545": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-545": "",
+  "ozertuu/santa-2026-sota-portfolio-lb-124-544": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-544": "",
+  "jinusun/santa-2026-lb-124-545-register-wall-atlas": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-545": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-545": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1317,7 +1322,9 @@
   "kiyotomokuroda/santa-2026-proving-32-programs-are-shortest",
   "jinusun/santa-2026-lb-124-768-register-wall-atlas",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-767",
-  "jinusun/santa-2026-lb-124-759-register-wall-atlas"
+  "jinusun/santa-2026-lb-124-759-register-wall-atlas",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-544",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-544"
  ],
- "last_submitted": 124545
+ "last_submitted": 124544
 }
