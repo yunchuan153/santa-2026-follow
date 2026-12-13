@@ -1292,7 +1292,11 @@
   "ozertuu/santa-2026-open-frontier-lb-124-510": "",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-510": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-510": "",
-  "jinusun/santa-2026-lb-124-510-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-510-register-wall-atlas": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-509": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-509": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-509": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-509": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1432,5 +1436,5 @@
   "kirilltym/124-518-find-a-shortcut-from-scratch-on-cpu",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-510"
  ],
- "last_submitted": 124510
+ "last_submitted": 124509
 }
