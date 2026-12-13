@@ -1367,7 +1367,11 @@
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-492": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-492": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-492": "",
-  "jinusun/santa-2026-lb-124-492-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-492-register-wall-atlas": "",
+  "jinusun/santa-2026-lb-124-491-register-wall-atlas": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-491": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-491": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-491": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1519,5 +1523,5 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-492",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-491"
  ],
- "last_submitted": 124492
+ "last_submitted": 124491
 }
