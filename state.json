@@ -1340,7 +1340,11 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-496": "",
   "sid0sid/santa-2026-gpu-bilinear-mitm-cloud": "",
   "sid0sid/santa-2026-alg-refactor-hcub-cloud": "",
-  "sid0sid/santa-2026-cluster-destroy-lns-hyperwalk-c20": ""
+  "sid0sid/santa-2026-cluster-destroy-lns-hyperwalk-c20": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-496": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-496": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-496": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-496": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
