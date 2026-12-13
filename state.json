@@ -1318,7 +1318,11 @@
   "minoriendou/santa-2026-124-502-by-rebuilding-three-targets": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-502": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-502": "",
-  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-502": ""
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-502": "",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-500": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-500": "",
+  "minoriendou/santa-2026-124-500-by-rebuilding-four-targets": "",
+  "jinusun/santa-2026-lb-124-501-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1458,7 +1462,8 @@
   "kirilltym/124-518-find-a-shortcut-from-scratch-on-cpu",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-510",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-505",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-502"
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-502",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-500"
  ],
- "last_submitted": 124502
+ "last_submitted": 124500
 }
