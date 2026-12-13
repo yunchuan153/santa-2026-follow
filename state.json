@@ -140,7 +140,8 @@
   "omralinovtllama/santa-2026-frontier-lineage-log",
   "pawekonrad/santa-2026-pawekonrad-lengths",
   "mikhail84/santa-2026-optimality-check",
-  "muhammadahmeddata/santa-2026-step-savings-and-waste-forensics"
+  "muhammadahmeddata/santa-2026-step-savings-and-waste-forensics",
+  "tucoteixeira/diabetes-deaths-admissions-brazil-2015-2024"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
