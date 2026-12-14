@@ -1451,7 +1451,10 @@
   "ozertuu/santa-2026-open-frontier-lb-124-474": "",
   "jinusun/santa-2026-lb-124-474-register-wall-atlas": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-474": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-474": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-474": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-473": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-473": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-473": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1613,7 +1616,8 @@
   "sadiqguru/which-puzzle-improves-next",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-475",
   "bytetraveller/santa-2026-124475-verified-frontier",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-474"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-474",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-473"
  ],
- "last_submitted": 124474
+ "last_submitted": 124473
 }
