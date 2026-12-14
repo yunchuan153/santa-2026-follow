@@ -1446,7 +1446,12 @@
   "ozertuu/santa-2026-open-frontier-lb-124-475": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-475": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-475": "",
-  "primeccsoc/santa-2026-optimizer-v1": ""
+  "primeccsoc/santa-2026-optimizer-v1": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-474": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-474": "",
+  "jinusun/santa-2026-lb-124-474-register-wall-atlas": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-474": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-474": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1606,7 +1611,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-478",
   "minoriendou/santa-2026-124-477-four-numbers-used-twice",
   "sadiqguru/which-puzzle-improves-next",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-475"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-475",
+  "bytetraveller/santa-2026-124475-verified-frontier",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-474"
  ],
- "last_submitted": 124475
+ "last_submitted": 124474
 }
