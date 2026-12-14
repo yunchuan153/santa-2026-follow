@@ -1523,7 +1523,10 @@
   "ozertuu/santa-2026-open-frontier-lb-124-464": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-464": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-464": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-464": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-464": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-463": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-463": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-463": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1704,7 +1707,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-465",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-464",
   "akashkushwaha1092/notebookeafa2323c8",
-  "dxeeeee/santa-2026-csv-checker-step-optimizer"
+  "dxeeeee/santa-2026-csv-checker-step-optimizer",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-463"
  ],
- "last_submitted": 124464
+ "last_submitted": 124463
 }
