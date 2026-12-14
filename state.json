@@ -1425,7 +1425,8 @@
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-481": "",
   "ozertuu/santa-2026-open-frontier-lb-124-480": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-480": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-481": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-481": "",
+  "minoriendou/santa-2026-124-479-six-targets-one-step-saved": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1579,7 +1580,9 @@
   "dtvisguy/santa-2026-ancestry-charts-building-targets",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-487",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-487",
-  "ozertuu/santa-2026-open-frontier-lb-124-484"
+  "ozertuu/santa-2026-open-frontier-lb-124-484",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-479",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-479"
  ],
- "last_submitted": 124480
+ "last_submitted": 124479
 }
