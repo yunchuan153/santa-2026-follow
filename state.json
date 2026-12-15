@@ -1574,7 +1574,9 @@
   "sharad9369/santa-2026-v82-viktor-fork": "",
   "sharad9369/santa-2026-v82-rudolph2-fork": "",
   "sharad9369/santa-2026-v83-jinusun-fork": "",
-  "sharad9369/santa-2026-v83-rudolph-fork": ""
+  "sharad9369/santa-2026-v83-rudolph-fork": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-460": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-460": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1762,7 +1764,8 @@
   "kuzija/santa-2026-puzzle-forensics",
   "kuzija/santa-2026-program-anatomy",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-461",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-460"
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-460",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-460"
  ],
- "last_submitted": 124461
+ "last_submitted": 124460
 }
