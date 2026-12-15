@@ -1631,7 +1631,11 @@
   "boruikang/santa-2026-live-intel-frontier-lb-124-450": "",
   "jinusun/santa-2026-lb-124-450-register-wall-atlas": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-450": "",
-  "yispqr/how-to-reach-124-450-on-santa-2026": ""
+  "yispqr/how-to-reach-124-450-on-santa-2026": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-449": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-449": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-449": "",
+  "helloromiro/santa-2026-puzzle-155-in-209-steps": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1836,7 +1840,8 @@
   "abobakrelhussaini/what-a-target-costs-where-the-instructions-go",
   "jinusun/santa-2026-lb-124-451-register-wall-atlas",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-451",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-450"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-450",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-449"
  ],
- "last_submitted": 124450
+ "last_submitted": 124449
 }
