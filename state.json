@@ -1553,7 +1553,17 @@
   "sharad9369/santa-2026-v81-jinusun-fork": "",
   "katsudonchan/reach-124-462-in-santa-2026-verified-reproduction": "",
   "sharad9369/santa-2026-v81-deeprebuild-fork": "",
-  "sharad9369/santa-2026-v81-rudolph-fork": ""
+  "sharad9369/santa-2026-v81-rudolph-fork": "",
+  "sharad9369/santa-2026-v82-boruikang-fork": "",
+  "sharad9369/santa-2026-v82-omralinov-fork": "",
+  "sharad9369/santa-2026-v82-jinusun-fork": "",
+  "sharad9369/santa-2026-v82-hyperwalk-fork": "",
+  "sharad9369/santa-2026-v82-ozertuu-fork": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-461": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-461": "",
+  "jinusun/santa-2026-lb-124-461-register-wall-atlas": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-461": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-461": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1739,7 +1749,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-462",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-462",
   "kuzija/santa-2026-puzzle-forensics",
-  "kuzija/santa-2026-program-anatomy"
+  "kuzija/santa-2026-program-anatomy",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-461"
  ],
- "last_submitted": 124462
+ "last_submitted": 124461
 }
