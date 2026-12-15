@@ -1621,7 +1621,10 @@
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-453": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-453": "",
   "ozertuu/santa-2026-open-frontier-lb-124-453": "",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-453": ""
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-453": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-451": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-451": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-451": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1823,7 +1826,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-455",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-454",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-453",
-  "abobakrelhussaini/what-a-target-costs-where-the-instructions-go"
+  "abobakrelhussaini/what-a-target-costs-where-the-instructions-go",
+  "jinusun/santa-2026-lb-124-451-register-wall-atlas",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-451"
  ],
- "last_submitted": 124452
+ "last_submitted": 124451
 }
