@@ -1677,7 +1677,11 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-438": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-438": "",
   "ozertuu/santa-2026-open-frontier-lb-124-438": "",
-  "kavindamihiran/santa-2026-124-442-5-puzzle-families-explained": ""
+  "kavindamihiran/santa-2026-124-442-5-puzzle-families-explained": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-437": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-437": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-437": "",
+  "jinusun/santa-2026-lb-124-438-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1893,7 +1897,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-445",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-444",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-444",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-438"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-438",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-437"
  ],
- "last_submitted": 124438
+ "last_submitted": 124437
 }
