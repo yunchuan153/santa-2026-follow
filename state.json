@@ -1727,7 +1727,10 @@
   "sharad9369/santa-2026-v116-deeprebuild-fork": "",
   "sharad9369/santa-2026-v116-kaliden-fork": "",
   "sharad9369/santa-2026-v116-ozertuu-fork": "",
-  "subratabiswas65/santa-elf-calculators-2026": ""
+  "subratabiswas65/santa-elf-calculators-2026": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-432": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-432": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-432": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1966,7 +1969,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-435",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-434",
   "bytetraveller/santa-2026-124434-verified-frontier",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-433"
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-433",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-432"
  ],
- "last_submitted": 124434
+ "last_submitted": 124432
 }
