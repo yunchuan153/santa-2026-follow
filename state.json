@@ -1732,7 +1732,12 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-432": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-432": "",
   "kavindamihiran/santa-2026-124-432-5-puzzle-families-explained": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-431": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-431": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-431": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-431": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-431": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-431": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-431": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -1972,7 +1977,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-434",
   "bytetraveller/santa-2026-124434-verified-frontier",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-433",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-432"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-432",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-431"
  ],
  "last_submitted": 124431
 }
