@@ -77,7 +77,8 @@
   "ghazarosbarseghyan91/santa-2026-kg-state": "",
   "ghazarosbarseghyan91/santa-2026-program-pool": "",
   "coltondowning/santa-2026-public-frontier-bank": "",
-  "adrikamandal/santa-2026-project-zip": ""
+  "adrikamandal/santa-2026-project-zip": "",
+  "fleongg/santa-2026-slow-cooling-engine-and-programs": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -1840,7 +1841,12 @@
   "sharad9369/santa-2026-v142-hyperwalk-fork": "",
   "sharad9369/santa-2026-v142-ozertuu-fork": "",
   "sharad9369/santa-2026-v142-prvsiyan-fork": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-421": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-421": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-331": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-331": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-331": "",
+  "fleongg/santa-2026-slow-cooling-eda-lb-124-331": "",
+  "akibshaikh07/santa-2026-public-program-portfolio": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2117,7 +2123,9 @@
   "cosmorin/124-467-reference-public-verified-lab-x-astra",
   "atenau/santa-2026-cp-sat-merge-checker-holdout-test",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-422",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-421"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-421",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-331",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-331"
  ],
- "last_submitted": 124421
+ "last_submitted": 124331
 }
