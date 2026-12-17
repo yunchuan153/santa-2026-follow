@@ -1797,7 +1797,8 @@
   "banany338/santa-2026-124-424-explained-triwalk-anneal": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-424": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-424": "",
-  "jinusun/santa-2026-lb-124-425-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-425-register-wall-atlas": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-424": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2051,7 +2052,8 @@
   "banany338/santa-2026-124-427-explained-triwalk-anneal",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-426",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-425",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-424"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-424",
+  "cosmorin/how-to-hit-124-436-in-santa-2026-explained"
  ],
  "last_submitted": 124424
 }
