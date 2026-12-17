@@ -1787,7 +1787,13 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-426": "",
   "jinusun/santa-2026-lb-124-426-register-wall-atlas": "",
   "ozertuu/santa-2026-open-frontier-lb-124-426": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-426": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-426": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-425": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-425": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-426": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-425": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-426": "",
+  "banany338/santa-2026-124-426-explained-triwalk-anneal": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2039,7 +2045,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-427",
   "provocateur100/santa-2026-do-you-really-need-49-registers",
   "banany338/santa-2026-124-427-explained-triwalk-anneal",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-426"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-426",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-425"
  ],
- "last_submitted": 124426
+ "last_submitted": 124425
 }
