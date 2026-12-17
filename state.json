@@ -1825,7 +1825,12 @@
   "ozertuu/santa-2026-open-frontier-lb-124-422": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-422": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-422": "",
-  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-422": ""
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-422": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-421": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-421": "",
+  "dariushafshar/santa-2026-own-scorer-best-of-public-programs": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-421": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-421": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2101,7 +2106,8 @@
   "cosmorin/how-to-get-124-424-santa-public-exact-lab-x-fable",
   "cosmorin/124-467-reference-public-verified-lab-x-astra",
   "atenau/santa-2026-cp-sat-merge-checker-holdout-test",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-422"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-422",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-421"
  ],
- "last_submitted": 124422
+ "last_submitted": 124421
 }
