@@ -1813,7 +1813,9 @@
   "cosmorin/how-to-hit-124-833-in-santa-2026-lab-x-neon": "",
   "cosmorin/how-to-hit-124-424-in-santa-2026-lab-x-carbon": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-424": "",
-  "mrkunkun/124424-verified-public-lab-santa-2026": ""
+  "mrkunkun/124424-verified-public-lab-santa-2026": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-423": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-423": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2077,7 +2079,15 @@
   "cosmorin/124-467-santa-2026-ja-public-exact-lab-x-carbon",
   "cosmorin/124-467-santa-2026-faq-public-exact-lab-x-fable",
   "cosmorin/124-467-santa-2026-pt-public-exact-lab-x-carbon",
-  "katsudonchan/santa-2026-verified-public-lab-diff"
+  "katsudonchan/santa-2026-verified-public-lab-diff",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-423",
+  "cosmorin/124-467-from-public-verified-lab-x-astra",
+  "cosmorin/124-467-step-public-verified-lab-x-fable",
+  "cosmorin/124-467-santa-2026-score-public-exact-lab-x-fable",
+  "cosmorin/124-467-korean-public-verified-lab-x-glm-5-4",
+  "cosmorin/124-467-annotated-public-exact-lab-x-neon",
+  "cosmorin/124-467-santa-2026-cn-public-verified-lab-x-astra",
+  "cosmorin/124-467-santa-2026-es-public-verified-lab-x-neon"
  ],
- "last_submitted": 124424
+ "last_submitted": 124423
 }
