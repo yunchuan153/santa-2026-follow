@@ -1757,7 +1757,8 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-430": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-430": "",
   "minoriendou/santa-2026-124-430-six-steps-48-registers": "",
-  "jinusun/santa-2026-lb-124-430-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-430-register-wall-atlas": "",
+  "bytetraveller/santa-2026-124430-verified-frontier": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
