@@ -1873,7 +1873,8 @@
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-325": "",
   "ozertuu/santa-2026-open-frontier-lb-124-325": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-325": "",
-  "starjump/mitm-124423-rotor-batch-0-pub-of-6": ""
+  "starjump/mitm-124423-rotor-batch-0-pub-of-6": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-324": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2160,7 +2161,10 @@
   "provocateur100/santa-2026-lab-75-of-90-steps-then-0-of-4",
   "provocateur100/santa-2026-lab-log-6-export-7-keep-6",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-326",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-325"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-325",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-324",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-324",
+  "provocateur100/santa-lab-0-of-1-000-shortened-with-1-new-value"
  ],
- "last_submitted": 124325
+ "last_submitted": 124324
 }
