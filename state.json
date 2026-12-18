@@ -156,7 +156,8 @@
   "computingamerica/the-roommate-dividend-what-living-alone-costs",
   "tuncaymamedov/santa-2026-lengths-tuncaymamedov",
   "yashashmathur01/santa-2026-lengths-124k",
-  "haileycheng/santa-2026-public-leaderboard-snapshots"
+  "haileycheng/santa-2026-public-leaderboard-snapshots",
+  "firestick/santa-2026-lengths-124324"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -1891,7 +1892,10 @@
   "sharad9369/santa-2026-v149-boruikang-fork": "",
   "sharad9369/santa-2026-v149-hyperwalk-fork": "",
   "sharad9369/santa-2026-v148-banany-fork": "",
-  "bytetraveller/santa-2026-124324-verified-frontier": ""
+  "bytetraveller/santa-2026-124324-verified-frontier": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-323": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-323": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-323": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2183,7 +2187,8 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-324",
   "provocateur100/santa-lab-0-of-1-000-shortened-with-1-new-value",
   "haileycheng/santa-2026-at-42-what-12-past-santas-say",
-  "cosmorin/how-to-hit-124-319-public-exact-lab-x-carbon"
+  "cosmorin/how-to-hit-124-319-public-exact-lab-x-carbon",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-323"
  ],
- "last_submitted": 124324
+ "last_submitted": 124323
 }
