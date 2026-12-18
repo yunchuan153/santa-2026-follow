@@ -157,7 +157,8 @@
   "tuncaymamedov/santa-2026-lengths-tuncaymamedov",
   "yashashmathur01/santa-2026-lengths-124k",
   "haileycheng/santa-2026-public-leaderboard-snapshots",
-  "firestick/santa-2026-lengths-124324"
+  "firestick/santa-2026-lengths-124324",
+  "shengxianzheng/santa-2026-per-puzzle-lengths-124322"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -1905,7 +1906,9 @@
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-322": "",
   "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-322": "",
   "ozertuu/santa-2026-open-frontier-lb-124-322": "",
-  "turalaliyev123/santa-2026-is-public-frontier-locally-optimal": ""
+  "turalaliyev123/santa-2026-is-public-frontier-locally-optimal": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-322": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-295": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
