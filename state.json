@@ -1909,7 +1909,11 @@
   "turalaliyev123/santa-2026-is-public-frontier-locally-optimal": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-322": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-295": "",
-  "ghazarosbarseghyan91/santa-2026-worker-1": ""
+  "ghazarosbarseghyan91/santa-2026-worker-1": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-321": "",
+  "goodpjw2008/santa-2026-deep-rebuild-annealing-lb-124-321": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-321": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-321": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2206,7 +2210,8 @@
   "jinusun/santa-2026-lb-124-322-register-wall-atlas",
   "cosmorin/how-to-hit-124-295-public-exact-lab-x-astra",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-322",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-322"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-322",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-321"
  ],
  "last_submitted": 124321
 }
