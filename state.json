@@ -2051,7 +2051,8 @@
   "jinusun/santa-2026-lb-124-216-register-wall-atlas": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-216": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-216": "",
-  "girrajjangid/santa-2026-advanced-multi-source-program": ""
+  "girrajjangid/santa-2026-advanced-multi-source-program": "",
+  "akibshaikh07/santa-2026-lb-124-216-every-step-matters": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2414,7 +2415,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-216",
   "katsudonchan/124-216-santa-verified-public-lab",
   "rizz01107/santa-own-program-pruning-dead-op-removal",
-  "rizz01107/santa-own-annealing-delete-repair-solver"
+  "rizz01107/santa-own-annealing-delete-repair-solver",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-215"
  ],
  "last_submitted": 124216
 }
