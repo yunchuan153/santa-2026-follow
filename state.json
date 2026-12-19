@@ -2144,7 +2144,9 @@
   "fhjzwh/santa-2026-world-1-public-exact-124-199": "",
   "dennis6886/santa-2026-elf-calculator-public-merge": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-199": "",
-  "akibshaikh07/santa-2026-124-199-every-instruction-counts": ""
+  "akibshaikh07/santa-2026-124-199-every-instruction-counts": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-198": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-198": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2570,7 +2572,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-199",
   "katsudonchan/124-197-santa-verified-public-lab",
   "katsudonchan/124-196-santa-verified-public-lab",
-  "katsudonchan/124-191-santa-verified-public-lab"
+  "katsudonchan/124-191-santa-verified-public-lab",
+  "ozertuu/santa-2026-open-frontier-lb-124-198",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-198"
  ],
- "last_submitted": 124199
+ "last_submitted": 124198
 }
