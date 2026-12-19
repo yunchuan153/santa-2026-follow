@@ -160,7 +160,8 @@
   "haileycheng/santa-2026-public-leaderboard-snapshots",
   "firestick/santa-2026-lengths-124324",
   "shengxianzheng/santa-2026-per-puzzle-lengths-124322",
-  "liuzewen123/santa-2026-lengths-124053"
+  "liuzewen123/santa-2026-lengths-124053",
+  "sbdn1234/santa-2026-elf-calculator-anatomy-solver-records"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -2148,7 +2149,14 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-198": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-198": "",
   "cosmorin/santa-2026-world-1-public-exact-124-198": "",
-  "jinusun/santa-2026-lb-124-198-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-198-register-wall-atlas": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-197": "",
+  "jinusun/santa-2026-lb-124-197-register-wall-atlas": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-197": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-197": "",
+  "fhjzwh/santa-2026-world-1-public-exact-124-198": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-197": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-198": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2576,7 +2584,8 @@
   "katsudonchan/124-196-santa-verified-public-lab",
   "katsudonchan/124-191-santa-verified-public-lab",
   "ozertuu/santa-2026-open-frontier-lb-124-198",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-198"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-198",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-197"
  ],
- "last_submitted": 124198
+ "last_submitted": 124197
 }
