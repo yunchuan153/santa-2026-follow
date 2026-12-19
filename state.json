@@ -2025,7 +2025,12 @@
   "jinusun/santa-2026-lb-124-220-register-wall-atlas": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-220": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-220": "",
-  "ozertuu/santa-2026-open-frontier-lb-124-220": ""
+  "ozertuu/santa-2026-open-frontier-lb-124-220": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-219": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-219": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-219": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-220": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-219": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2381,7 +2386,8 @@
   "cosmorin/124-221-from-public-verified-lab-x-astra",
   "katsudonchan/124-221-santa-verified-public-lab",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-220",
-  "cosmorin/how-to-hit-124-221-public-exact-lab-x-neon"
+  "cosmorin/how-to-hit-124-221-public-exact-lab-x-neon",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-219"
  ],
  "last_submitted": 124219
 }
