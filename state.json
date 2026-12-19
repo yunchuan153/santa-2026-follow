@@ -2126,7 +2126,11 @@
   "fhjzwh/santa-2026-world-1-public-exact-124-203": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-203": "",
   "akibshaikh07/santa-2026-124-203-every-instruction-counts": "",
-  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-203": ""
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-203": "",
+  "yummyummy/santa-124220-cosmorin-reproduction": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-200": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-200": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-200": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2542,7 +2546,10 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-203",
   "sharad9369/santa-2026-v186-katsudonchan-fork",
   "katsudonchan/124-201-santa-verified-public-lab",
-  "quantilimitedcrystal/notebooke2aa52af34"
+  "quantilimitedcrystal/notebooke2aa52af34",
+  "foodwood/santa-2026-verified-reproduction-ledger-124203",
+  "azrialkukuhprasetyo/santa-2026-solver-a-verified-124-220",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-200"
  ],
- "last_submitted": 124203
+ "last_submitted": 124200
 }
