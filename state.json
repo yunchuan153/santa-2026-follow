@@ -2049,7 +2049,9 @@
   "bytetraveller/santa-2026-124216-verified-frontier": "",
   "cosmorin/santa-2026-world-1-public-exact-124-216": "",
   "jinusun/santa-2026-lb-124-216-register-wall-atlas": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-216": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-216": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-216": "",
+  "girrajjangid/santa-2026-advanced-multi-source-program": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2410,7 +2412,8 @@
   "jinusun/santa-2026-lb-124-218-register-wall-atlas",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-218",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-216",
-  "katsudonchan/124-216-santa-verified-public-lab"
+  "katsudonchan/124-216-santa-verified-public-lab",
+  "rizz01107/santa-own-program-pruning-dead-op-removal"
  ],
  "last_submitted": 124216
 }
