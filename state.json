@@ -2112,7 +2112,17 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-204": "",
   "ozertuu/santa-2026-open-frontier-lb-124-204": "",
   "sameershaikh27/santa-2026-can-one-intermediate-disappear": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-203": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-203": "",
+  "jinusun/santa-2026-lb-124-203-register-wall-atlas": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-203": "",
+  "sharad9369/santa-2026-v186-viktor3blue-fork": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-204": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-203": "",
+  "sharad9369/santa-2026-v186-boruikang-fork": "",
+  "sharad9369/santa-2026-v186-hyperwalk-fork": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-203": "",
+  "sharad9369/santa-2026-v186-ozertuu-fork": "",
+  "sharad9369/santa-2026-v186-jinusun-fork": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2524,7 +2534,9 @@
   "katsudonchan/124-208-santa-verified-public-lab",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-206",
   "katsudonchan/124-206-santa-verified-public-lab",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-204"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-204",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-203",
+  "sharad9369/santa-2026-v186-katsudonchan-fork"
  ],
  "last_submitted": 124203
 }
