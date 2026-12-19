@@ -2088,7 +2088,8 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-209": "",
   "ozertuu/santa-2026-open-frontier-lb-124-208": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-208": "",
-  "jinusun/santa-2026-lb-124-209-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-209-register-wall-atlas": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-208": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2491,7 +2492,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-212",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-211",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-210",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-209"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-209",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-208"
  ],
  "last_submitted": 124208
 }
