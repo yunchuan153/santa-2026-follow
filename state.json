@@ -2058,7 +2058,9 @@
   "ozertuu/santa-2026-open-frontier-lb-124-214": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-214": "",
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-215": "",
-  "jinusun/santa-2026-lb-124-214-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-214-register-wall-atlas": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-213": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-213": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2423,7 +2425,16 @@
   "rizz01107/santa-own-program-pruning-dead-op-removal",
   "rizz01107/santa-own-annealing-delete-repair-solver",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-215",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-214"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-214",
+  "cosmorin/124-214-santa-2026-pt-public-exact-lab-x-carbon",
+  "cosmorin/124-214-santa-2026-ja-public-exact-lab-x-carbon",
+  "cosmorin/124-214-from-public-verified-lab-x-astra",
+  "cosmorin/124-214-annotated-public-exact-lab-x-neon",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-213",
+  "cosmorin/124-214-santa-2026-dag-public-exact-lab-x-carbon",
+  "cosmorin/how-to-hit-124-214-public-exact-lab-x-carbon",
+  "cosmorin/124-214-explained-public-verified-lab-x-glm-5-4",
+  "cosmorin/how-to-hit-124-214-public-exact-lab-x-astra"
  ],
- "last_submitted": 124214
+ "last_submitted": 124213
 }
