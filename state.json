@@ -2093,7 +2093,9 @@
   "jinusun/santa-2026-lb-124-208-register-wall-atlas": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-208": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-208": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-207": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-207": "",
+  "akibshaikh07/santa-2026-124-207-five-puzzles-seven-step": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-207": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2500,7 +2502,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-208",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-207",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-207",
-  "katsudonchan/124-210-santa-verified-public-lab"
+  "katsudonchan/124-210-santa-verified-public-lab",
+  "jinusun/santa-2026-lb-124-207-register-wall-atlas",
+  "katsudonchan/124-208-santa-verified-public-lab"
  ],
  "last_submitted": 124207
 }
