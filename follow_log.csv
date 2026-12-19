@@ -624,3 +624,6 @@ date_utc,source,total,delta,replaced,winners
 2026-12-19 02:30:58,submit,124306,-1,0,0
 2026-12-19 03:00:58,nb:sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-221,124221,85,45,45
 2026-12-19 03:01:01,submit,124221,-85,0,0
+2026-12-19 04:30:53,nb:jinusun/santa-2026-lb-124-220-register-wall-atlas,124220,1,1,1
+2026-12-19 04:30:55,nb:goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-220,124219,1,1,1
+2026-12-19 04:31:00,submit,124219,-2,0,0
