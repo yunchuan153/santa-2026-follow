@@ -2176,7 +2176,8 @@
   "cosmorin/santa-2026-world-1-public-exact-124-194": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-194": "",
   "jinusun/santa-2026-lb-124-194-register-wall-atlas": "",
-  "sharad9369/santa-2026-v192-leoengine-fork": ""
+  "sharad9369/santa-2026-v192-leoengine-fork": "",
+  "fhjzwh/santa-2026-world-1-public-exact-124-194": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2608,7 +2609,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-197",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-196",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-194",
-  "katsudonchan/124-187-santa-verified-public-lab"
+  "katsudonchan/124-187-santa-verified-public-lab",
+  "katsudonchan/124-186-santa-verified-public-lab"
  ],
  "last_submitted": 124194
 }
