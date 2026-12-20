@@ -2317,7 +2317,10 @@
   "ozertuu/santa-2026-open-frontier-lb-124-171": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-171": "",
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-171": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-172": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-172": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-171": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-171": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-171": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2962,7 +2965,8 @@
   "cosmorin/how-to-hit-124-173-public-exact-lab-x-astra",
   "cosmorin/how-to-hit-124-173-calib-public-exact-lab-x-astra",
   "katsudonchan/124-166-santa-verified-public-lab",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-171"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-171",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-171"
  ],
  "last_submitted": 124171
 }
