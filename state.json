@@ -2231,7 +2231,8 @@
   "sharad9369/santa-2026-v200-bytetraveller-fork": "",
   "sharad9369/santa-2026-v200-dennis-fork": "",
   "sharad9369/santa-2026-v200-gamerdsinghvi-fork": "",
-  "fhjzwh/124-185-santa-2026-ja-public-exact-lab-x-carbon": ""
+  "fhjzwh/124-185-santa-2026-ja-public-exact-lab-x-carbon": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-185": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2755,7 +2756,12 @@
   "cosmorin/124-185-santa-2026-pt-public-exact-lab-x-carbon",
   "cosmorin/how-to-hit-124-185-public-exact-lab-x-carbon",
   "cosmorin/how-to-reach-124-185-public-exact-lab-x-fable",
-  "cosmorin/124-185-santa-2026-ja-public-exact-lab-x-carbon"
+  "cosmorin/124-185-santa-2026-ja-public-exact-lab-x-carbon",
+  "cosmorin/124-185-santa-2026-dag-public-exact-lab-x-carbon",
+  "cosmorin/124-185-ledger-public-verified-list-x-neon",
+  "cosmorin/124-185-vertex-public-exact-lab-x-fable",
+  "cosmorin/how-to-verify-124-185-public-exact-lab-x-carbon",
+  "cosmorin/how-to-get-124-185-santa-public-exact-lab-x-fable"
  ],
  "last_submitted": 124185
 }
