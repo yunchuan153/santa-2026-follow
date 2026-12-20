@@ -2215,7 +2215,12 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-186": "",
   "ozertuu/santa-2026-open-frontier-lb-124-187": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-188": "",
-  "cosmorin/santa-2026-world-1-public-exact-124-188": ""
+  "cosmorin/santa-2026-world-1-public-exact-124-188": "",
+  "sharad9369/santa-2026-v200-ozertuu-fork": "",
+  "fhjzwh/santa-2026-world-1-public-exact-124-186": "",
+  "jinusun/santa-2026-lb-124-186-register-wall-atlas": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-186": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-186": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2685,7 +2690,17 @@
   "cosmorin/how-to-mint-124-190-public-exact-lab-x-neon",
   "cosmorin/124-190-proof-public-exact-lab-x-glm-5-4",
   "cosmorin/124-190-route-public-verified-lab-x-carbon",
-  "cosmorin/124-190-ledger-public-verified-list-x-astra"
+  "cosmorin/124-190-ledger-public-verified-list-x-astra",
+  "cosmorin/124-190-from-public-verified-lab-x-astra",
+  "cosmorin/124-190-santa-2026-score-public-exact-lab-x-fable",
+  "cosmorin/124-190-annotated-public-exact-lab-x-neon",
+  "cosmorin/124-190-vertex-public-exact-lab-x-fable",
+  "cosmorin/124-190-santa-2026-pt-public-exact-lab-x-carbon",
+  "katsudonchan/124-179-santa-verified-public-lab",
+  "cosmorin/124-190-reference-public-verified-lab-x-astra",
+  "cosmorin/124-190-step-public-verified-lab-x-fable",
+  "cosmorin/124-190-korean-public-verified-lab-x-glm-5-4",
+  "cosmorin/124-190-santa-2026-cn-public-verified-lab-x-astra"
  ],
  "last_submitted": 124186
 }
