@@ -2283,7 +2283,10 @@
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-175": "",
   "cosmorin/santa-2026-world-1-public-exact-124-177": "",
   "jinusun/santa-2026-lb-124-177-register-wall-atlas": "",
-  "superduperspacezebra/santa-2026-polaris-gpu-surgeon-lb-124-177": ""
+  "superduperspacezebra/santa-2026-polaris-gpu-surgeon-lb-124-177": "",
+  "hazard1919/124-175-verified-public-lab-santa-2026": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-175": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-175": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2870,7 +2873,10 @@
   "cosmorin/124-178-santa-2026-score-public-exact-lab-x-fable",
   "cosmorin/124-178-santa-2026-pt-public-exact-lab-x-carbon",
   "cosmorin/124-178-santa-2026-ja-public-exact-lab-x-carbon",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-175"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-175",
+  "ghazarosbarseghyan91/santa-2026-strategy-05-graph-rl-rewriting",
+  "ghazarosbarseghyan91/santa-2026-strategy-03-gnn-branch-and-bound",
+  "ghazarosbarseghyan91/santa-2026-strategy-02-mcts-egraph-construction"
  ],
  "last_submitted": 124175
 }
