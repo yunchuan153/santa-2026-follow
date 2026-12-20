@@ -79,7 +79,8 @@
   "coltondowning/santa-2026-public-frontier-bank": "",
   "adrikamandal/santa-2026-project-zip": "",
   "fleongg/santa-2026-slow-cooling-engine-and-programs": "",
-  "mikhail84/santa-2026-exact": ""
+  "mikhail84/santa-2026-exact": "",
+  "ghazarosbarseghyan91/santa-2026-graph-strategies-utils": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -2275,7 +2276,14 @@
   "boruikang/santa-2026-live-intel-frontier-lb-124-178": "",
   "caseyjpn20261126/santa-2026-lb-124-178-verified-reproduction": "",
   "superduperspacezebra/santa-2026-polaris-gpu-surgeon-lb-124-178": "",
-  "akibshaikh07/santa-2026-124-178-every-instruction-counts": ""
+  "akibshaikh07/santa-2026-124-178-every-instruction-counts": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-175": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-175": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-177": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-175": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-177": "",
+  "jinusun/santa-2026-lb-124-177-register-wall-atlas": "",
+  "superduperspacezebra/santa-2026-polaris-gpu-surgeon-lb-124-177": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2861,7 +2869,8 @@
   "cosmorin/124-178-santa-cn-public-verified-lab-x-carbon",
   "cosmorin/124-178-santa-2026-score-public-exact-lab-x-fable",
   "cosmorin/124-178-santa-2026-pt-public-exact-lab-x-carbon",
-  "cosmorin/124-178-santa-2026-ja-public-exact-lab-x-carbon"
+  "cosmorin/124-178-santa-2026-ja-public-exact-lab-x-carbon",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-175"
  ],
- "last_submitted": 124178
+ "last_submitted": 124175
 }
