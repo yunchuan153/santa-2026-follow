@@ -2301,7 +2301,13 @@
   "sharad9369/santa-2026-v213-jinusun-fork": "",
   "sharad9369/santa-2026-v213-hyperwalk-fork": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-174": "",
-  "viktorbarbarich/search-animated-in-3blue1brown-style-124-175": ""
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-175": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-173": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-173": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-173": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-173": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-174": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-174": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2925,7 +2931,8 @@
   "sharad9369/santa-2026-v213-katsudonchan-fork",
   "cosmorin/124-175-vertex-public-exact-lab-x-fable",
   "ghazarosbarseghyan91/santa-2026-kg-gnn-demo",
-  "foodwood/santa-2026-verified-reproduction-ledger-124175"
+  "foodwood/santa-2026-verified-reproduction-ledger-124175",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-173"
  ],
- "last_submitted": 124174
+ "last_submitted": 124173
 }
