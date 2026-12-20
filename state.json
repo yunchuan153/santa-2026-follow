@@ -161,7 +161,8 @@
   "firestick/santa-2026-lengths-124324",
   "shengxianzheng/santa-2026-per-puzzle-lengths-124322",
   "liuzewen123/santa-2026-lengths-124053",
-  "sbdn1234/santa-2026-elf-calculator-anatomy-solver-records"
+  "sbdn1234/santa-2026-elf-calculator-anatomy-solver-records",
+  "aptologia/us-housing-market-and-home-values-p02-2026"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -2220,7 +2221,10 @@
   "fhjzwh/santa-2026-world-1-public-exact-124-186": "",
   "jinusun/santa-2026-lb-124-186-register-wall-atlas": "",
   "cosmorin/santa-2026-world-1-public-exact-124-186": "",
-  "ozertuu/santa-2026-open-frontier-lb-124-186": ""
+  "ozertuu/santa-2026-open-frontier-lb-124-186": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-185": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-185": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-185": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2700,7 +2704,19 @@
   "cosmorin/124-190-reference-public-verified-lab-x-astra",
   "cosmorin/124-190-step-public-verified-lab-x-fable",
   "cosmorin/124-190-korean-public-verified-lab-x-glm-5-4",
-  "cosmorin/124-190-santa-2026-cn-public-verified-lab-x-astra"
+  "cosmorin/124-190-santa-2026-cn-public-verified-lab-x-astra",
+  "cosmorin/124-186-santa-2026-ja-public-exact-lab-x-carbon",
+  "cosmorin/how-to-reach-124-186-public-exact-lab-x-neon",
+  "cosmorin/124-186-santa-jp-public-verified-lab-x-glm-5-4",
+  "cosmorin/124-186-santa-cn-public-verified-lab-x-carbon",
+  "cosmorin/124-186-proof-public-exact-lab-x-glm-5-4",
+  "cosmorin/how-to-hit-124-186-public-exact-lab-x-fable",
+  "cosmorin/124-186-explained-public-verified-lab-x-glm-5-4",
+  "cosmorin/how-to-hit-124-186-public-exact-lab-x-carbon",
+  "cosmorin/how-to-reach-124-186-public-exact-lab-x-fable",
+  "cosmorin/how-to-hit-124-186-public-exact-lab-x-astra",
+  "cosmorin/how-to-hit-124-186-public-exact-lab-x-neon",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-185"
  ],
- "last_submitted": 124186
+ "last_submitted": 124185
 }
