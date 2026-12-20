@@ -2232,7 +2232,10 @@
   "sharad9369/santa-2026-v200-dennis-fork": "",
   "sharad9369/santa-2026-v200-gamerdsinghvi-fork": "",
   "fhjzwh/124-185-santa-2026-ja-public-exact-lab-x-carbon": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-185": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-185": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-184": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-184": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-184": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2771,7 +2774,8 @@
   "cosmorin/124-185-route-public-verified-lab-x-carbon",
   "cosmorin/124-185-reference-public-verified-lab-x-astra",
   "cosmorin/124-185-step-public-verified-lab-x-fable",
-  "cosmorin/124-185-korean-public-verified-lab-x-glm-5-4"
+  "cosmorin/124-185-korean-public-verified-lab-x-glm-5-4",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-184"
  ],
- "last_submitted": 124185
+ "last_submitted": 124184
 }
