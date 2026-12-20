@@ -162,7 +162,8 @@
   "shengxianzheng/santa-2026-per-puzzle-lengths-124322",
   "liuzewen123/santa-2026-lengths-124053",
   "sbdn1234/santa-2026-elf-calculator-anatomy-solver-records",
-  "aptologia/us-housing-market-and-home-values-p02-2026"
+  "aptologia/us-housing-market-and-home-values-p02-2026",
+  "aptologia/us-rent-affordability-p02-2026"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -2236,7 +2237,9 @@
   "ozertuu/santa-2026-open-frontier-lb-124-184": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-184": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-184": "",
-  "cosmorin/santa-2026-world-1-public-exact-124-184": ""
+  "cosmorin/santa-2026-world-1-public-exact-124-184": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-184": "",
+  "jinusun/santa-2026-lb-124-184-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2776,7 +2779,9 @@
   "cosmorin/124-185-reference-public-verified-lab-x-astra",
   "cosmorin/124-185-step-public-verified-lab-x-fable",
   "cosmorin/124-185-korean-public-verified-lab-x-glm-5-4",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-184"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-184",
+  "katsudonchan/124-177-santa-verified-public-lab",
+  "cosmorin/how-to-hit-124-184-calib-public-exact-lab-x-astra"
  ],
  "last_submitted": 124184
 }
