@@ -2244,7 +2244,14 @@
   "fhjzwh/santa-2026-world-1-public-exact-124-184": "",
   "bytetraveller/santa-2026-124184-verified-frontier": "",
   "yummyummy/santa-124184-cosmorin-reproduction": "",
-  "akibshaikh07/santa-2026-124-184-every-instruction-counts": ""
+  "akibshaikh07/santa-2026-124-184-every-instruction-counts": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-182": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-182": "",
+  "jinusun/santa-2026-lb-124-182-register-wall-atlas": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-182": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-182": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-182": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-182": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2789,7 +2796,8 @@
   "cosmorin/how-to-hit-124-184-calib-public-exact-lab-x-astra",
   "cosmorin/how-to-hit-124-184-public-exact-lab-x-astra",
   "cosmorin/how-to-hit-124-184-public-verified-lab-x-astra",
-  "cosmorin/how-to-hit-124-184-public-exact-lab-x-glm-5-4"
+  "cosmorin/how-to-hit-124-184-public-exact-lab-x-glm-5-4",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-182"
  ],
- "last_submitted": 124184
+ "last_submitted": 124182
 }
