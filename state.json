@@ -2268,7 +2268,10 @@
   "caseyjpn20261126/santa-2026-lb-124-180-verified-reproduction": "",
   "cosmorin/santa-2026-world-1-public-exact-124-178": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-178": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-178": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-178": "",
+  "hazard1919/124-178-verified-public-lab-santa-2026": "",
+  "fhjzwh/santa-2026-world-1-public-exact-124-178": "",
+  "jinusun/santa-2026-lb-124-178-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2822,7 +2825,12 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-180",
   "jinusun/santa-2026-lb-124-180-register-wall-atlas",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-178",
-  "katsudonchan/124-171-santa-verified-public-lab"
+  "katsudonchan/124-171-santa-verified-public-lab",
+  "cosmorin/how-to-reach-124-178-public-exact-lab-x-fable",
+  "cosmorin/how-to-hit-124-178-public-verified-lab-x-astra",
+  "cosmorin/how-to-hit-124-178-public-exact-lab-x-astra",
+  "cosmorin/how-to-hit-124-178-public-exact-lab-x-neon",
+  "cosmorin/how-to-hit-124-178-calib-public-exact-lab-x-astra"
  ],
  "last_submitted": 124178
 }
