@@ -2299,7 +2299,9 @@
   "sharad9369/santa-2026-v213-boruikang-fork": "",
   "sharad9369/santa-2026-v213-gamerdsinghvi-fork": "",
   "sharad9369/santa-2026-v213-jinusun-fork": "",
-  "sharad9369/santa-2026-v213-hyperwalk-fork": ""
+  "sharad9369/santa-2026-v213-hyperwalk-fork": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-174": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-175": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2925,5 +2927,5 @@
   "ghazarosbarseghyan91/santa-2026-kg-gnn-demo",
   "foodwood/santa-2026-verified-reproduction-ledger-124175"
  ],
- "last_submitted": 124175
+ "last_submitted": 124174
 }
