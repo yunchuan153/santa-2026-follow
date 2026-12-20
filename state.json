@@ -2271,7 +2271,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-178": "",
   "hazard1919/124-178-verified-public-lab-santa-2026": "",
   "fhjzwh/santa-2026-world-1-public-exact-124-178": "",
-  "jinusun/santa-2026-lb-124-178-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-178-register-wall-atlas": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-178": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2830,7 +2831,19 @@
   "cosmorin/how-to-hit-124-178-public-verified-lab-x-astra",
   "cosmorin/how-to-hit-124-178-public-exact-lab-x-astra",
   "cosmorin/how-to-hit-124-178-public-exact-lab-x-neon",
-  "cosmorin/how-to-hit-124-178-calib-public-exact-lab-x-astra"
+  "cosmorin/how-to-hit-124-178-calib-public-exact-lab-x-astra",
+  "cosmorin/124-178-route-public-verified-lab-x-carbon",
+  "cosmorin/124-178-replay-public-verified-lab-x-fable",
+  "cosmorin/124-178-proof-public-exact-lab-x-glm-5-4",
+  "cosmorin/124-178-ledger-public-verified-list-x-astra",
+  "cosmorin/124-178-from-public-verified-lab-x-astra",
+  "cosmorin/124-178-annotated-public-exact-lab-x-neon",
+  "cosmorin/how-to-verify-124-178-public-exact-lab-x-carbon",
+  "cosmorin/how-to-hit-124-178-public-exact-lab-x-glm-5-4",
+  "cosmorin/how-to-get-124-178-santa-public-exact-lab-x-fable",
+  "cosmorin/how-to-copy-124-178-public-exact-lab-x-astra",
+  "cosmorin/124-178-santa-2026-dag-public-exact-lab-x-carbon",
+  "cosmorin/124-178-ledger-public-verified-list-x-neon"
  ],
  "last_submitted": 124178
 }
