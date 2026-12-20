@@ -2292,7 +2292,8 @@
   "hazard1919/124-175-in-santa-2026-verified-public-merge": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-175": "",
   "superduperspacezebra/santa-2026-polaris-gpu-surgeon-lb-124-175": "",
-  "yummyummy/santa-merge-124-175-verified-exact-lab": ""
+  "yummyummy/santa-merge-124-175-verified-exact-lab": "",
+  "fhjzwh/santa-2026-world-1-public-exact-124-175": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2883,7 +2884,10 @@
   "ghazarosbarseghyan91/santa-2026-strategy-05-graph-rl-rewriting",
   "ghazarosbarseghyan91/santa-2026-strategy-03-gnn-branch-and-bound",
   "ghazarosbarseghyan91/santa-2026-strategy-02-mcts-egraph-construction",
-  "katsudonchan/124-168-santa-verified-public-lab"
+  "katsudonchan/124-168-santa-verified-public-lab",
+  "cosmorin/how-to-hit-124-175-public-verified-lab-x-astra",
+  "cosmorin/how-to-hit-124-175-public-exact-lab-x-astra",
+  "cosmorin/how-to-hit-124-175-calib-public-exact-lab-x-astra"
  ],
  "last_submitted": 124175
 }
