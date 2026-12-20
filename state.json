@@ -2230,7 +2230,8 @@
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-185": "",
   "sharad9369/santa-2026-v200-bytetraveller-fork": "",
   "sharad9369/santa-2026-v200-dennis-fork": "",
-  "sharad9369/santa-2026-v200-gamerdsinghvi-fork": ""
+  "sharad9369/santa-2026-v200-gamerdsinghvi-fork": "",
+  "fhjzwh/124-185-santa-2026-ja-public-exact-lab-x-carbon": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2743,7 +2744,18 @@
   "cosmorin/how-to-hit-124-185-public-exact-lab-x-neon",
   "cosmorin/124-186-route-public-verified-lab-x-carbon",
   "cosmorin/124-186-ledger-public-verified-list-x-astra",
-  "cosmorin/124-186-replay-public-verified-lab-x-fable"
+  "cosmorin/124-186-replay-public-verified-lab-x-fable",
+  "cosmorin/how-to-copy-124-185-public-exact-lab-x-astra",
+  "cosmorin/how-to-hit-124-185-public-exact-lab-x-fable",
+  "cosmorin/124-185-santa-2026-es-public-verified-lab-x-neon",
+  "cosmorin/124-185-from-public-verified-lab-x-astra",
+  "cosmorin/124-185-santa-2026-score-public-exact-lab-x-fable",
+  "cosmorin/124-185-annotated-public-exact-lab-x-neon",
+  "cosmorin/124-185-explained-public-verified-lab-x-glm-5-4",
+  "cosmorin/124-185-santa-2026-pt-public-exact-lab-x-carbon",
+  "cosmorin/how-to-hit-124-185-public-exact-lab-x-carbon",
+  "cosmorin/how-to-reach-124-185-public-exact-lab-x-fable",
+  "cosmorin/124-185-santa-2026-ja-public-exact-lab-x-carbon"
  ],
  "last_submitted": 124185
 }
