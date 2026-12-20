@@ -2321,7 +2321,13 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-171": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-171": "",
   "cosmorin/santa-2026-world-1-public-exact-124-171": "",
-  "jinusun/santa-2026-lb-124-171-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-124-171-register-wall-atlas": "",
+  "sharad9369/santa-2026-v219-boruikang-fork": "",
+  "sharad9369/santa-2026-v219-viktor3blue-fork": "",
+  "sharad9369/santa-2026-v219-jinusun-fork": "",
+  "sharad9369/santa-2026-v219-gamerdsinghvi-fork": "",
+  "sharad9369/santa-2026-v219-hyperwalk-fork": "",
+  "sharad9369/santa-2026-v219-ozertuu-fork": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -2967,7 +2973,16 @@
   "cosmorin/how-to-hit-124-173-calib-public-exact-lab-x-astra",
   "katsudonchan/124-166-santa-verified-public-lab",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-171",
-  "viktorbarbarich/search-animated-in-3blue1brown-style-124-171"
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-171",
+  "cosmorin/124-171-ledger-public-verified-list-x-astra",
+  "cosmorin/124-171-santa-cn-public-verified-lab-x-carbon",
+  "cosmorin/124-171-santa-public-exact-lab-x-neon",
+  "cosmorin/how-to-reach-124-171-public-exact-lab-x-neon",
+  "cosmorin/how-to-get-124-171-public-exact-lab-x-glm-5-4",
+  "cosmorin/124-171-santa-2026-dag-public-exact-lab-x-carbon",
+  "cosmorin/124-171-ledger-public-verified-list-x-neon",
+  "cosmorin/how-to-get-124-171-santa-public-exact-lab-x-fable",
+  "cosmorin/how-to-hit-124-171-public-exact-lab-x-glm-5-4"
  ],
  "last_submitted": 124171
 }
