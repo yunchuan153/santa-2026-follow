@@ -2443,7 +2443,11 @@
   "fhjzwh/santa-2026-open-frontier-lb-124-157": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-156": "",
   "ozertuu/santa-2026-open-frontier-lb-124-156": "",
-  "boruikang/santa-2026-live-intel-frontier-lb-124-157": ""
+  "boruikang/santa-2026-live-intel-frontier-lb-124-157": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-155": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-155": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-156": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-156": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3218,7 +3222,8 @@
   "katsudonchan/124-147-santa-verified-public-lab",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-156",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-156",
-  "akhilchintu987/santa-2026-beginner-eda"
+  "akhilchintu987/santa-2026-beginner-eda",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-155"
  ],
- "last_submitted": 124156
+ "last_submitted": 124155
 }
