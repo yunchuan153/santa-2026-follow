@@ -167,7 +167,8 @@
   "aptologia/us-rent-affordability-p02-2026",
   "mfurkanyumsak/santa-2026-lengths-124138",
   "aptologia/us-housing-market-and-home-prices-p03-2026",
-  "zacplischka/santa-2026-puzzle-improvement-history"
+  "zacplischka/santa-2026-puzzle-improvement-history",
+  "aptologia/us-rent-and-apartments-p13-2026"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -2439,7 +2440,10 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-158": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-157": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-157": "",
-  "fhjzwh/santa-2026-open-frontier-lb-124-157": ""
+  "fhjzwh/santa-2026-open-frontier-lb-124-157": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-156": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-156": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-157": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3212,7 +3216,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-157",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-157",
   "katsudonchan/124-147-santa-verified-public-lab",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-156"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-156",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-156",
+  "akhilchintu987/santa-2026-beginner-eda"
  ],
- "last_submitted": 124157
+ "last_submitted": 124156
 }
