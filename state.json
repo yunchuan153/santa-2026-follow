@@ -2396,7 +2396,9 @@
   "boruikang/santa-2026-live-intel-frontier-lb-124-164": "",
   "ozertuu/santa-2026-open-frontier-lb-124-163": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-163": "",
-  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-163": ""
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-163": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-163": "",
+  "jinusun/santa-2026-lb-124-163-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3142,7 +3144,8 @@
   "cosmorin/how-to-verify-124-165-public-exact-lab-x-carbon",
   "cosmorin/how-to-reach-124-165-public-exact-lab-x-fable",
   "katsudonchan/124-156-santa-verified-public-lab",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-163"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-163",
+  "katsudonchan/124-154-santa-verified-public-lab"
  ],
  "last_submitted": 124163
 }
