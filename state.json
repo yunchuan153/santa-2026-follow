@@ -2404,7 +2404,11 @@
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-161": "",
   "cosmorin/santa-2026-world-1-public-exact-124-162": "",
   "jinusun/santa-2026-lb-124-162-register-wall-atlas": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-162": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-162": "",
+  "cosmorin/santa-2026-world-1-public-exact-124-161": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-163": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-161": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-161": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
