@@ -170,7 +170,8 @@
   "aptologia/us-housing-market-and-home-prices-p03-2026",
   "zacplischka/santa-2026-puzzle-improvement-history",
   "aptologia/us-rent-and-apartments-p13-2026",
-  "aptologia/us-rent-and-apartments-p53-2026"
+  "aptologia/us-rent-and-apartments-p53-2026",
+  "aptologia/us-rent-and-apartments-p54-2026"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -3255,7 +3256,8 @@
   "akibshaikh07/santa-2026-124-155-every-instruction-counts",
   "ozertuu/santa-2026-open-frontier-lb-124-153",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-153",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-152"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-152",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-151"
  ],
  "last_submitted": 124152
 }
