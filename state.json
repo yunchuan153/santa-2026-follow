@@ -2417,7 +2417,10 @@
   "fhjzwh/santa-2026-world-1-public-exact-124-161": "",
   "sharad9369/santa-2026-v232-ozertuu-fork": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-161": "",
-  "kalidenaiarys/santa-2026-register-rewrites-lb-124-161": ""
+  "kalidenaiarys/santa-2026-register-rewrites-lb-124-161": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-160": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-160": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-160": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3183,7 +3186,9 @@
   "fhjzwh/santa-2026-world-1-public-exact-124-162",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-161",
   "katsudonchan/124-151-santa-verified-public-lab",
-  "akibshaikh07/santa-2026-124-161-every-instruction-counts"
+  "akibshaikh07/santa-2026-124-161-every-instruction-counts",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-160",
+  "cosmorin/how-to-hit-124-161-public-verified-lab-x-carbon"
  ],
- "last_submitted": 124161
+ "last_submitted": 124160
 }
