@@ -2629,7 +2629,9 @@
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-010": "",
   "raunakdey07/santa-2026-elf-calculator-124-010": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-010": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-010": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-010": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-910": "",
+  "akashkushwaha1092/santa2026-horner-solver": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3462,5 +3464,5 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-910",
   "takuyakataiwa22fb055/santa-2026-123-910-steps-200-steps-saved"
  ],
- "last_submitted": 124010
+ "last_submitted": 123910
 }
