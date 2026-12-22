@@ -2651,7 +2651,11 @@
   "ozertuu/santa-2026-public-frontier-lb-123-906": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-906": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-905": "",
-  "ozertuu/santa-2026-public-frontier-lb-123-905": ""
+  "ozertuu/santa-2026-public-frontier-lb-123-905": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-901": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-901": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-901": "",
+  "xaxipirulazo/santa-2026-long-gpu-walks-from-other-lineages": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3490,5 +3494,5 @@
   "akibshaikh07/santa-2026-123-909-every-instruction-counts",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-905"
  ],
- "last_submitted": 123905
+ "last_submitted": 123901
 }
