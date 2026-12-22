@@ -172,7 +172,8 @@
   "aptologia/us-rent-and-apartments-p13-2026",
   "aptologia/us-rent-and-apartments-p53-2026",
   "aptologia/us-rent-and-apartments-p54-2026",
-  "englishpatient/santa-2026-per-puzzle-lengths"
+  "englishpatient/santa-2026-per-puzzle-lengths",
+  "amitv113/santa-2026-lengths-124135"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -2551,7 +2552,10 @@
   "ozertuu/santa-2026-open-frontier-lb-124-135": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-135": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-135": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-134": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-134": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-124-134": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-134": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-134": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3358,7 +3362,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-137",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-136",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-135",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-135"
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-135",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-134"
  ],
  "last_submitted": 124134
 }
