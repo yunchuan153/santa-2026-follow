@@ -173,7 +173,8 @@
   "aptologia/us-rent-and-apartments-p53-2026",
   "aptologia/us-rent-and-apartments-p54-2026",
   "englishpatient/santa-2026-per-puzzle-lengths",
-  "amitv113/santa-2026-lengths-124135"
+  "amitv113/santa-2026-lengths-124135",
+  "sonamwangzerlepcha/santa-2026-program-pool"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -2555,7 +2556,18 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-134": "",
   "viktorbarbarich/search-animated-in-3blue1brown-style-124-134": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-134": "",
-  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-134": ""
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-134": "",
+  "sharad9369/santa-2026-v251-dennismerge-fork": "",
+  "sharad9369/santa-2026-v251-avazaku-fork": "",
+  "sharad9369/santa-2026-v251-bytetraveller-fork": "",
+  "sharad9369/santa-2026-v251-ozertuu143-fork": "",
+  "sharad9369/santa-2026-v251-boruikang-fork": "",
+  "ozertuu/santa-2026-open-frontier-lb-124-134": "",
+  "sharad9369/santa-2026-v251-gamerdsinghvi-fork": "",
+  "sharad9369/santa-2026-v251-ozertuu-fork": "",
+  "sharad9369/santa-2026-v251-hyperwalk-fork": "",
+  "sharad9369/santa-2026-v251-viktor3blue-fork": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-134": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3364,7 +3376,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-135",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-135",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-134",
-  "katsudonchan/124-122-santa-verified-public-lab"
+  "katsudonchan/124-122-santa-verified-public-lab",
+  "sharad9369/santa-2026-v251-katsudonchan-fork"
  ],
  "last_submitted": 124134
 }
