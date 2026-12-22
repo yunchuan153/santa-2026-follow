@@ -2593,7 +2593,9 @@
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-130": "",
   "boruikang/santa-2026-live-intel-frontier-lb-124-130": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-129": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-129": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-129": "",
+  "boruikang/santa-2026-live-intel-frontier-lb-124-129": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-129": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
