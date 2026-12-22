@@ -2505,7 +2505,10 @@
   "sharad9369/santa-2026-v245-gamerdsinghvi-fork": "",
   "sharad9369/santa-2026-v245-ozertuu-fork": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-146": "",
-  "c8h10n4o2caffe/how-to-hit-124-147-santa-2026-public-merge-lab": ""
+  "c8h10n4o2caffe/how-to-hit-124-147-santa-2026-public-merge-lab": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-124-145": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-145": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-146": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3294,7 +3297,10 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-147",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-147",
   "sharad9369/santa-2026-v245-katsudonchan-fork",
-  "ozertuu/santa-2026-public-frontier-lb-124-146"
+  "ozertuu/santa-2026-public-frontier-lb-124-146",
+  "ozertuu/santa-2026-public-frontier-lb-124-145",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-145",
+  "kaba777/bronze124165-openai-daily-score-improving-pipeline"
  ],
- "last_submitted": 124146
+ "last_submitted": 124145
 }
