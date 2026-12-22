@@ -2631,7 +2631,10 @@
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-010": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-010": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-910": "",
-  "akashkushwaha1092/santa2026-horner-solver": ""
+  "akashkushwaha1092/santa2026-horner-solver": "",
+  "sharad9369/santa-2026-v264-dennismerge-fork": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-909": "",
+  "fhjzwh/123910-unverified-santa-certified-replay": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3462,7 +3465,8 @@
   "takuyakataiwa22fb055/santa-2026-124-011-steps-100-shorter-programs",
   "katsudonchan/124-101-santa-verified-public-lab",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-910",
-  "takuyakataiwa22fb055/santa-2026-123-910-steps-200-steps-saved"
+  "takuyakataiwa22fb055/santa-2026-123-910-steps-200-steps-saved",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-909"
  ],
- "last_submitted": 123910
+ "last_submitted": 123909
 }
