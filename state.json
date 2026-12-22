@@ -82,7 +82,8 @@
   "mikhail84/santa-2026-exact": "",
   "ghazarosbarseghyan91/santa-2026-graph-strategies-utils": "",
   "aristophanivan/santa-2026-slowcool-124153": "",
-  "n01else/santa-2026-open-frontier-programs-124112": ""
+  "n01else/santa-2026-open-frontier-programs-124112": "",
+  "takuyakataiwa22fb055/santa-2026-124011-steps-public-baseline": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -2624,7 +2625,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-112": "",
   "ozertuu/santa-2026-public-frontier-lb-124-112": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-111": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-111": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-111": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-010": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3451,7 +3453,9 @@
   "moranzavdi/santa-2026-o-engine-log",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-125",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-125",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-111"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-124-111",
+  "takuyakataiwa22fb055/santa-2026-124-011-steps-100-shorter-programs",
+  "katsudonchan/124-101-santa-verified-public-lab"
  ],
- "last_submitted": 124111
+ "last_submitted": 124010
 }
