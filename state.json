@@ -2645,7 +2645,9 @@
   "sharad9369/santa-2026-v264-leoengine-fork": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-907": "",
   "sharad9369/santa-2026-v265-gamerdsinghvi-fork": "",
-  "akibshaikh07/santa-2026-124-111-inside-the-elf-calculator": ""
+  "akibshaikh07/santa-2026-124-111-inside-the-elf-calculator": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-123-907": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-906": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3483,5 +3485,5 @@
   "akibshaikh07/santa-2026-123-910-inside-the-elf-calculator",
   "akibshaikh07/santa-2026-123-909-every-instruction-counts"
  ],
- "last_submitted": 123907
+ "last_submitted": 123906
 }
