@@ -2622,7 +2622,9 @@
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-124-111": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-112": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-112": "",
-  "ozertuu/santa-2026-public-frontier-lb-124-112": ""
+  "ozertuu/santa-2026-public-frontier-lb-124-112": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-124-111": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-124-111": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
