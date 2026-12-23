@@ -2681,7 +2681,8 @@
   "sharad9369/santa-2026-v271-jinusun-fork": "",
   "sharad9369/santa-2026-v271-bytetraveller-fork": "",
   "sharad9369/santa-2026-v271-avazaku-fork": "",
-  "sharad9369/santa-2026-v271-leoengine-fork": ""
+  "sharad9369/santa-2026-v271-leoengine-fork": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-897": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3523,5 +3524,5 @@
   "katsudonchan/123-891-santa-verified-public-lab",
   "sharad9369/santa-2026-v271-katsudonchan-fork"
  ],
- "last_submitted": 123896
+ "last_submitted": 123895
 }
