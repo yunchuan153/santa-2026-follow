@@ -858,3 +858,5 @@ date_utc,source,total,delta,replaced,winners
 2026-12-23 22:01:04,submit,123842,-2,0,0
 2026-12-23 22:46:02,nb:goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-842,123840,2,2,2
 2026-12-23 22:46:06,submit,123840,-2,0,0
+2026-12-23 23:01:05,nb:gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-842,123839,1,1,1
+2026-12-23 23:01:11,submit,123839,-1,0,0
