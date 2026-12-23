@@ -825,3 +825,6 @@ date_utc,source,total,delta,replaced,winners
 2026-12-23 09:01:10,submit,123875,-1,0,0
 2026-12-23 11:01:20,nb:goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-875,123873,2,1,1
 2026-12-23 11:01:24,submit,123873,-2,0,0
+2026-12-23 12:45:48,nb:xaxipirulazo/santa-2026-a-gift-from-the-grinch-lb-123-874,123872,1,1,1
+2026-12-23 12:45:49,nb:goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-874,123871,1,1,1
+2026-12-23 12:45:50,submit,123871,-2,0,0
