@@ -183,7 +183,8 @@
   "amitv113/santa-2026-lengths-123891",
   "firestick/santa-2026-lengths-123877",
   "adofirst/frota-sc-por-municipio-e-tipo-outubro-2026",
-  "ayanulrahman/santa-visual-files-dec-24-2026"
+  "ayanulrahman/santa-visual-files-dec-24-2026",
+  "ayanulrahman/santa-visual-high-files-dec-24-2026"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -2823,7 +2824,11 @@
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-842": "",
   "ozertuu/santa-2026-public-frontier-lb-123-842": "",
   "siemmebrahtu/santa-2026-verified-public-merge-lb-123-842": "",
-  "akibshaikh07/santa-2026-lb-123844-merge-value-fusion": ""
+  "akibshaikh07/santa-2026-lb-123844-merge-value-fusion": "",
+  "siemmebrahtu/lb-123-840-verified-public-merge-what-changed": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-840": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-840": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-840": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3712,7 +3717,8 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-842",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-841",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-841",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-842"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-842",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-840"
  ],
- "last_submitted": 123839
+ "last_submitted": 123838
 }
