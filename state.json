@@ -181,7 +181,8 @@
   "sonamwangzerlepcha/santa-2026-program-pool",
   "labring/santa-2026-find-silent-fallbacks-in-solver-runs",
   "amitv113/santa-2026-lengths-123891",
-  "firestick/santa-2026-lengths-123877"
+  "firestick/santa-2026-lengths-123877",
+  "adofirst/frota-sc-por-municipio-e-tipo-outubro-2026"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -2760,7 +2761,11 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-871": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-870": "",
   "ozertuu/santa-2026-public-frontier-lb-123-870": "",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-870": ""
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-870": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-861": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-862": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-862": "",
+  "akibshaikh07/santa-2026-123-870-every-instruction-counts": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3622,7 +3627,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-871",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-871",
   "sharad9369/santa-2026-v284-katsudonchan-fork",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-870"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-870",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-862",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-862"
  ],
- "last_submitted": 123868
+ "last_submitted": 123859
 }
