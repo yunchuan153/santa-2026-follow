@@ -179,7 +179,8 @@
   "englishpatient/santa-2026-per-puzzle-lengths",
   "amitv113/santa-2026-lengths-124135",
   "sonamwangzerlepcha/santa-2026-program-pool",
-  "labring/santa-2026-find-silent-fallbacks-in-solver-runs"
+  "labring/santa-2026-find-silent-fallbacks-in-solver-runs",
+  "amitv113/santa-2026-lengths-123891"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
