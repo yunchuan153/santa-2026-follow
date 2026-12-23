@@ -2705,7 +2705,9 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-887": "",
   "jinusun/santa-2026-lb-123-887-register-wall-atlas": "",
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-885": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-886": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-886": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-885": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-885": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3549,7 +3551,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-896",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-889",
   "katsudonchan/123-882-santa-verified-public-lab",
-  "s00u7a/santa-2026-verified-merge"
+  "s00u7a/santa-2026-verified-merge",
+  "jinusun/santa-2026-lb-123-885-register-wall-atlas"
  ],
  "last_submitted": 123883
 }
