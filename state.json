@@ -2919,7 +2919,10 @@
   "sharad9369/santa-2026-v302-dennismerge-fork": "",
   "sharad9369/santa-2026-v302-ozertuupub-fork": "",
   "sharad9369/santa-2026-v302-gamerdsinghvi-fork": "",
-  "sharad9369/santa-2026-v302-hyperwalk-fork": ""
+  "sharad9369/santa-2026-v302-hyperwalk-fork": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-812": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-812": "",
+  "siemmebrahtu/lb-123-812-verified-public-merge-what-changed": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3837,7 +3840,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-816",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-814",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-813",
-  "sharad9369/santa-2026-v302-katsudonchan-fork"
+  "sharad9369/santa-2026-v302-katsudonchan-fork",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-812"
  ],
  "last_submitted": 123810
 }
