@@ -2937,7 +2937,12 @@
   "avazaku/elf-calc-ten-free-writes-three-fewer-registers": "",
   "ozertuu/santa-2026-public-frontier-lb-123-810": "",
   "sefacicek46/santa-2026-chronicle-163k-to-123-810-open-source": "",
-  "jinusun/santa-2026-lb-123-810-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-123-810-register-wall-atlas": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-809": "",
+  "jinusun/santa-2026-lb-123-809-register-wall-atlas": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-809": "",
+  "siemmebrahtu/lb-123-809-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-809": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3858,7 +3863,8 @@
   "sharad9369/santa-2026-v302-katsudonchan-fork",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-812",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-811",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-810"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-810",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-809"
  ],
- "last_submitted": 123808
+ "last_submitted": 123807
 }
