@@ -2909,7 +2909,17 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-813": "",
   "siemmebrahtu/lb-123-813-verified-public-merge-what-changed": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-813": "",
-  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-814": ""
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-814": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-812": "",
+  "sharad9369/santa-2026-v302-leocutregrow-fork": "",
+  "sharad9369/santa-2026-v302-boruikang-fork": "",
+  "sharad9369/santa-2026-v302-viktor3blue-fork": "",
+  "sharad9369/santa-2026-v302-bytetraveller-fork": "",
+  "sharad9369/santa-2026-v302-avazaku-fork": "",
+  "sharad9369/santa-2026-v302-dennismerge-fork": "",
+  "sharad9369/santa-2026-v302-ozertuupub-fork": "",
+  "sharad9369/santa-2026-v302-gamerdsinghvi-fork": "",
+  "sharad9369/santa-2026-v302-hyperwalk-fork": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3826,7 +3836,8 @@
   "akibshaikh07/santa-2026-lb-123821-merge-value-fusion",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-816",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-814",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-813"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-813",
+  "sharad9369/santa-2026-v302-katsudonchan-fork"
  ],
- "last_submitted": 123811
+ "last_submitted": 123810
 }
