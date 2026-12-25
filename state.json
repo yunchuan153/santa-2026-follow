@@ -3054,7 +3054,20 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-792": "",
   "jinusun/santa-2026-lb-123-792-register-wall-atlas": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-792": "",
-  "bytetraveller/santa-2026-123792-verified-frontier": ""
+  "bytetraveller/santa-2026-123792-verified-frontier": "",
+  "sharad9369/santa-2026-v327-boruikang-fork": "",
+  "sharad9369/santa-2026-v327-avazakunew-fork": "",
+  "sharad9369/santa-2026-v327-penguin069-fork": "",
+  "sharad9369/santa-2026-v327-viktor3blue-fork": "",
+  "sharad9369/santa-2026-v327-hyperwalk-fork": "",
+  "sharad9369/santa-2026-v327-gamerdsinghvi-fork": "",
+  "sharad9369/santa-2026-v327-jinusun-fork": "",
+  "sharad9369/santa-2026-v327-bytetraveller-fork": "",
+  "sharad9369/santa-2026-v327-ozertuupub-fork": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-791": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-791": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-791": "",
+  "siemmebrahtu/lb-123-791-verified-public-merge-what-changed": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4001,7 +4014,9 @@
   "jinusun/santa-2026-lb-123-793-register-wall-atlas",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-792",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-792",
-  "syedasimalishah/santa-2026-verify-build-and-shrink-programs"
+  "syedasimalishah/santa-2026-verify-build-and-shrink-programs",
+  "sharad9369/santa-2026-v327-katsudonchan-fork",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-791"
  ],
- "last_submitted": 123790
+ "last_submitted": 123789
 }
