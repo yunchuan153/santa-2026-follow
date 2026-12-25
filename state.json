@@ -3078,7 +3078,12 @@
   "sharad9369/santa-2026-v327-leoengine-fork": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-790": "",
   "sharad9369/santa-2026-v328-ozertuupub-fork": "",
-  "viktorbarbarich/search-animated-in-3blue1brown-style-123-790": ""
+  "viktorbarbarich/search-animated-in-3blue1brown-style-123-790": "",
+  "siemmebrahtu/lb-123-788-verified-public-merge-what-changed": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-788": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-789": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-789": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-789": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4032,7 +4037,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-790",
   "akibshaikh07/santa-2026-lb-123790-merge-value-fusion",
   "avazaku/elf-calc-moving-six-writes-together",
-  "pradeep333singh/santa-2026-number-theory-in-the-targets"
+  "pradeep333singh/santa-2026-number-theory-in-the-targets",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-789"
  ],
- "last_submitted": 123788
+ "last_submitted": 123786
 }
