@@ -3044,7 +3044,9 @@
   "ozertuu/santa-2026-public-frontier-lb-123-793": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-793": "",
   "siemmebrahtu/lb-123-793-verified-public-merge-what-changed": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-793": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-793": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-793": "",
+  "akibshaikh07/santa-2026-lb-123793-merge-value-fusion": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3987,7 +3989,8 @@
   "whr0410/santa",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-795",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-794",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-793"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-793",
+  "jinusun/santa-2026-lb-123-793-register-wall-atlas"
  ],
  "last_submitted": 123791
 }
