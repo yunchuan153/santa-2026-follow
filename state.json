@@ -3028,7 +3028,13 @@
   "sharad9369/santa-2026-v321-viktor3blue-fork": "",
   "sharad9369/santa-2026-v321-leocutregrow-fork": "",
   "ztyz11/santa26-lns": "",
-  "zok2135/santa-2026-cpp-triwalk-lns-optimizer": ""
+  "zok2135/santa-2026-cpp-triwalk-lns-optimizer": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-795": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-795": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-795": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-795": "",
+  "siemmebrahtu/lb-123-795-verified-public-merge-what-changed": "",
+  "penguin069/santa-elf-calculator-verified-123795": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -3968,7 +3974,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-796",
   "ik786786/santa-2026-where-to-spend-your-next-cpu-hour",
   "darainbrit/elf-calculator-rust-solver",
-  "whr0410/santa"
+  "whr0410/santa",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-795"
  ],
- "last_submitted": 123794
+ "last_submitted": 123793
 }
