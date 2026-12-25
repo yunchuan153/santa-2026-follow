@@ -3114,7 +3114,14 @@
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-780": "",
   "ozertuu/santa-2026-public-frontier-lb-123-780": "",
   "siemmebrahtu/lb-123-780-verified-public-merge-what-changed": "",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-780": ""
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-780": "",
+  "avazaku/elf-calc-pairs-or-triples-first": "",
+  "ik786786/santa-2026-cheap-rebuilds-is-anything-left": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-779": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-779": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-779": "",
+  "siemmebrahtu/lb-123-779-verified-public-merge-what-changed": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-779": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4081,7 +4088,8 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-783",
   "ozertuu/santa-2026-public-frontier-lb-123-782",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-782",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-780"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-780",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-779"
  ],
- "last_submitted": 123778
+ "last_submitted": 123777
 }
