@@ -3260,7 +3260,9 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-730": "",
   "akibshaikh07/santa-2026-lb-123731-merge-value-fusion": "",
   "jinusun/santa-2026-lb-123-730-register-wall-atlas": "",
-  "avazaku/elf-calc-larger-blocks-after-convergence": ""
+  "avazaku/elf-calc-larger-blocks-after-convergence": "",
+  "siemmebrahtu/lb-123-729-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-729": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4255,7 +4257,8 @@
   "hamatz/santa-2026-public-frontier-lb-123-732",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-732",
   "mengdong6/notebook029https-www-kaggle-com-competiti5e5e9c3",
-  "akibshaikh07/santa-2026-lb-123732-merge-value-fusion"
+  "akibshaikh07/santa-2026-lb-123732-merge-value-fusion",
+  "jinusun/santa-2026-lb-123-729-register-wall-atlas"
  ],
- "last_submitted": 123728
+ "last_submitted": 123727
 }
