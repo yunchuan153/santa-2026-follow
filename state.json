@@ -193,7 +193,8 @@
   "mitik2/official-audio-guide-languages-at-major-museums",
   "sergey140146659/santa-2026-team-lengths-123727",
   "jarski/santa-2026-lengths-124492-dec10",
-  "amitv113/santa-2026-lengths-123796"
+  "amitv113/santa-2026-lengths-123796",
+  "amitv113/santa-2026-lengths-123752"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -3193,7 +3194,8 @@
   "siemmebrahtu/lb-123-750-verified-public-merge-what-changed": "",
   "kirilltym/123-750-cpu-solver-12-register-shortcuts": "",
   "jinusun/santa-2026-lb-123-752-register-wall-atlas": "",
-  "ozertuu/santa-2026-public-frontier-lb-123-749": ""
+  "ozertuu/santa-2026-public-frontier-lb-123-749": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-749": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4174,7 +4176,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-752",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-750",
   "siemmebrahtu/lb-123-749-verified-public-merge-what-changed",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-749"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-749",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-749"
  ],
  "last_submitted": 123747
 }
