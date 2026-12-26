@@ -956,3 +956,5 @@ date_utc,source,total,delta,replaced,winners
 2026-12-26 02:01:12,submit,123761,-1,0,0
 2026-12-26 02:15:52,nb:avazaku/elf-calc-one-write-costs-three-registers,123760,1,1,1
 2026-12-26 02:15:57,submit,123760,-1,0,0
+2026-12-26 04:01:05,nb:goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-758,123756,4,4,4
+2026-12-26 04:01:15,submit,123756,-4,0,0
