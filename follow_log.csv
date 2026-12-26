@@ -972,3 +972,5 @@ date_utc,source,total,delta,replaced,winners
 2026-12-26 08:31:10,submit,123738,-8,0,0
 2026-12-26 08:45:40,nb:goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-739,123737,1,1,1
 2026-12-26 08:45:44,submit,123737,-1,0,0
+2026-12-26 09:30:57,nb:siemmebrahtu/lb-123-736-verified-public-merge-what-changed,123734,3,3,3
+2026-12-26 09:31:01,submit,123734,-3,0,0
