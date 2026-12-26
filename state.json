@@ -196,7 +196,8 @@
   "jarski/santa-2026-lengths-124492-dec10",
   "amitv113/santa-2026-lengths-123796",
   "amitv113/santa-2026-lengths-123752",
-  "labring/santa-2026-which-puzzles-deserve-more-cpu-time"
+  "labring/santa-2026-which-puzzles-deserve-more-cpu-time",
+  "aryanawasthiteykik/santa-2026-cut-map"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -3268,7 +3269,10 @@
   "siemmebrahtu/lb-123-728-verified-public-merge-what-changed": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-728": "",
   "ozertuu/santa-2026-public-frontier-lb-123-728": "",
-  "jinusun/santa-2026-lb-123-728-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-123-728-register-wall-atlas": "",
+  "aryanawasthiteykik/santa-2026-8-050-cuts-0-savings-lb-123-748": "",
+  "aryanawasthiteykik/santa-2026-your-first-elf-program": "",
+  "adiltajdar/santa-2026-recombination-v4": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
