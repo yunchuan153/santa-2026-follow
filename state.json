@@ -3277,7 +3277,10 @@
   "siemmebrahtu/lb-123-727-verified-public-merge-what-changed": "",
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-727": "",
   "ozertuu/santa-2026-public-frontier-lb-123-727": "",
-  "danielwycoff/santa-2026-solver-progression-v8-v9-123-798": ""
+  "danielwycoff/santa-2026-solver-progression-v8-v9-123-798": "",
+  "siemmebrahtu/lb-123-725-verified-public-merge-what-changed": "",
+  "avazaku/elf-calc-scan-backwards-first": "",
+  "akibshaikh07/santa-2026-lb-123727-merge-value-fusion": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4276,7 +4279,9 @@
   "jinusun/santa-2026-lb-123-729-register-wall-atlas",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-728",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-727",
-  "rajakalavala/santa-2026-what-the-practice-labels-reveal"
+  "rajakalavala/santa-2026-what-the-practice-labels-reveal",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-725",
+  "michaeljan/santa-2026-where-the-frontier-still-moves"
  ],
- "last_submitted": 123725
+ "last_submitted": 123723
 }
