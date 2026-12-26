@@ -3262,7 +3262,10 @@
   "jinusun/santa-2026-lb-123-730-register-wall-atlas": "",
   "avazaku/elf-calc-larger-blocks-after-convergence": "",
   "siemmebrahtu/lb-123-729-verified-public-merge-what-changed": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-729": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-729": "",
+  "avazaku/elf-calc-two-tied-scores-two-shortcuts": "",
+  "siemmebrahtu/lb-123-728-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-728": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4260,5 +4263,5 @@
   "akibshaikh07/santa-2026-lb-123732-merge-value-fusion",
   "jinusun/santa-2026-lb-123-729-register-wall-atlas"
  ],
- "last_submitted": 123727
+ "last_submitted": 123726
 }
