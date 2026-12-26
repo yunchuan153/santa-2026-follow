@@ -3302,7 +3302,9 @@
   "akibshaikh07/santa-2026-lb-123724-merge-value-fusion": "",
   "ozertuu/santa-2026-public-frontier-lb-123-723": "",
   "siemmebrahtu/lb-123-723-verified-public-merge-what-changed": "",
-  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-723": ""
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-723": "",
+  "siemmebrahtu/lb-123-720-verified-public-merge-what-changed": "",
+  "hamatz/santa-2026-public-frontier-lb-123-720": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4307,5 +4309,5 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-724",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-723"
  ],
- "last_submitted": 123721
+ "last_submitted": 123718
 }
