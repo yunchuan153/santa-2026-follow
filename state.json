@@ -3234,7 +3234,13 @@
   "siemmebrahtu/lb-123-736-verified-public-merge-what-changed": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-736": "",
   "hamatz/santa-2026-public-frontier-lb-123-745": "",
-  "jinusun/santa-2026-lb-123-736-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-123-736-register-wall-atlas": "",
+  "avazaku/elf-calc-four-block-sizes-four-winners": "",
+  "akibshaikh07/santa-2026-lb-123736-merge-value-fusion": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-735": "",
+  "adiltajdar/santa-2026-verified-merge-improve": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-735": "",
+  "siemmebrahtu/lb-123-735-verified-public-merge-what-changed": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4224,7 +4230,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-739",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-736",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-736",
-  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-735"
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-735",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-735",
+  "hamatz/santa-2026-public-frontier-lb-123-732"
  ],
- "last_submitted": 123734
+ "last_submitted": 123733
 }
