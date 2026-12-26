@@ -3312,7 +3312,10 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-719": "",
   "ozertuu/santa-2026-public-frontier-lb-123-719": "",
   "siemmebrahtu/lb-123-719-verified-public-merge-what-changed": "",
-  "joweiwie/santa-2026-cross-basin-vsa-cascade-lb-123-719": ""
+  "joweiwie/santa-2026-cross-basin-vsa-cascade-lb-123-719": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-718": "",
+  "siemmebrahtu/lb-123-718-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-718": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4317,5 +4320,5 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-724",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-723"
  ],
- "last_submitted": 123717
+ "last_submitted": 123716
 }
