@@ -195,7 +195,8 @@
   "sergey140146659/santa-2026-team-lengths-123727",
   "jarski/santa-2026-lengths-124492-dec10",
   "amitv113/santa-2026-lengths-123796",
-  "amitv113/santa-2026-lengths-123752"
+  "amitv113/santa-2026-lengths-123752",
+  "labring/santa-2026-which-puzzles-deserve-more-cpu-time"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -3266,7 +3267,8 @@
   "avazaku/elf-calc-two-tied-scores-two-shortcuts": "",
   "siemmebrahtu/lb-123-728-verified-public-merge-what-changed": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-728": "",
-  "ozertuu/santa-2026-public-frontier-lb-123-728": ""
+  "ozertuu/santa-2026-public-frontier-lb-123-728": "",
+  "jinusun/santa-2026-lb-123-728-register-wall-atlas": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
