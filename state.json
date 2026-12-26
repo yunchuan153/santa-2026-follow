@@ -3259,7 +3259,8 @@
   "siemmebrahtu/lb-123-730-verified-public-merge-what-changed": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-730": "",
   "akibshaikh07/santa-2026-lb-123731-merge-value-fusion": "",
-  "jinusun/santa-2026-lb-123-730-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-123-730-register-wall-atlas": "",
+  "avazaku/elf-calc-larger-blocks-after-convergence": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
