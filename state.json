@@ -3275,7 +3275,8 @@
   "adiltajdar/santa-2026-recombination-v4": "",
   "kozykappa/santa-2026-shared-helper-dag-search-lb-123-728": "",
   "siemmebrahtu/lb-123-727-verified-public-merge-what-changed": "",
-  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-727": ""
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-727": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-727": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4273,7 +4274,8 @@
   "akibshaikh07/santa-2026-lb-123732-merge-value-fusion",
   "jinusun/santa-2026-lb-123-729-register-wall-atlas",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-728",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-727"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-727",
+  "rajakalavala/santa-2026-what-the-practice-labels-reveal"
  ],
  "last_submitted": 123725
 }
