@@ -89,7 +89,8 @@
   "sefacicek46/santa-2026-open-source-evolution-benchmark": "",
   "zikuanqi/santa-2026-latest-solution-123769": "",
   "yummyummy/santa-2026-merged-123775-programs-verified": "",
-  "jone520/santa-2026-123731-programs-and-search-source": ""
+  "jone520/santa-2026-123731-programs-and-search-source": "",
+  "liyouyi/santa-2026-five-shorter-programs": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -3442,7 +3443,10 @@
   "siemmebrahtu/lb-123-651-verified-public-merge-what-changed": "",
   "ozertuu/santa-2026-public-frontier-lb-123-651": "",
   "jinusun/santa-2026-lb-123-651-register-wall-atlas": "",
-  "sharad9369/santa-2026-v380-viktor652-fork": ""
+  "sharad9369/santa-2026-v380-viktor652-fork": "",
+  "siemmebrahtu/lb-123-613-verified-public-merge-what-changed": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-613": "",
+  "liyouyi/santa-2026-123-614-five-shorter-programs": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4462,7 +4466,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-655",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-652",
   "avazaku/elf-calc-a-warm-start-costs-two-registers",
-  "katsudonchan/road-to-557th-123-651-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-651-santa-bronze-public-lab",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-613"
  ],
- "last_submitted": 123651
+ "last_submitted": 123613
 }
