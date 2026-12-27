@@ -199,7 +199,8 @@
   "labring/santa-2026-which-puzzles-deserve-more-cpu-time",
   "aryanawasthiteykik/santa-2026-cut-map",
   "aryanawasthiteykik/santa-2026-elf-toolkit",
-  "amitv113/santa-2026-lengths-123686"
+  "amitv113/santa-2026-lengths-123686",
+  "dexpioncontact/dexpion-tweets-to-tokens"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -3420,7 +3421,9 @@
   "jinusun/santa-2026-lb-123-659-register-wall-atlas": "",
   "joweiwie/santa-2026-cross-basin-vsa-gcg-gpu-lb-123-657": "",
   "avazaku/elf-calc-break-a-fixed-point-with-one-shift": "",
-  "jinusun/santa-2026-lb-123-657-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-123-657-register-wall-atlas": "",
+  "siemmebrahtu/lb-123-655-verified-public-merge-what-changed": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-655": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4436,7 +4439,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-665",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-663",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-662",
-  "katsudonchan/road-to-557th-123-662-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-662-santa-bronze-public-lab",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-655"
  ],
- "last_submitted": 123657
+ "last_submitted": 123655
 }
