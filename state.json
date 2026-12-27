@@ -3482,7 +3482,9 @@
   "sharad9369/santa-2026-v386-jinusun606-fork": "",
   "sharad9369/santa-2026-v386-ozertuu606-fork": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-605": "",
-  "jinusun/santa-2026-lb-123-605-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-123-605-register-wall-atlas": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-605": "",
+  "avazaku/elf-calc-early-stopping-cost-two-registers": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4510,7 +4512,8 @@
   "spicyohi13/would-your-solver-find-it",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-606",
   "akibshaikh07/santa-2026-lb-123606-merge-value-fusion",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-605"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-605",
+  "katsudonchan/road-to-557th-123-605-santa-bronze-public-lab"
  ],
  "last_submitted": 123605
 }
