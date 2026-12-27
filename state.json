@@ -200,7 +200,8 @@
   "aryanawasthiteykik/santa-2026-cut-map",
   "aryanawasthiteykik/santa-2026-elf-toolkit",
   "amitv113/santa-2026-lengths-123686",
-  "dexpioncontact/dexpion-tweets-to-tokens"
+  "dexpioncontact/dexpion-tweets-to-tokens",
+  "aptologia/pp-co-es-indice-26"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -3432,7 +3433,10 @@
   "jinusun/santa-2026-lb-123-655-register-wall-atlas": "",
   "avazaku/elf-calc-smaller-stride-higher-peak": "",
   "jinusun/santa-2026-lb-123-654-register-wall-atlas": "",
-  "kozykappa/cpu-optimization-merge-123654": ""
+  "kozykappa/cpu-optimization-merge-123654": "",
+  "siemmebrahtu/lb-123-652-verified-public-merge-what-changed": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-652": "",
+  "oralia/santa-2026-123653-how-5-reaches-32-targets": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4449,7 +4453,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-663",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-662",
   "katsudonchan/road-to-557th-123-662-santa-bronze-public-lab",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-655"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-655",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-652"
  ],
- "last_submitted": 123654
+ "last_submitted": 123651
 }
