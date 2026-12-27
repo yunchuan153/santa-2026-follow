@@ -3436,7 +3436,11 @@
   "kozykappa/cpu-optimization-merge-123654": "",
   "siemmebrahtu/lb-123-652-verified-public-merge-what-changed": "",
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-652": "",
-  "oralia/santa-2026-123653-how-5-reaches-32-targets": ""
+  "oralia/santa-2026-123653-how-5-reaches-32-targets": "",
+  "viktorbarbarich/search-animated-in-3blue1brown-style-123-652": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-651": "",
+  "siemmebrahtu/lb-123-651-verified-public-merge-what-changed": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-651": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4454,7 +4458,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-662",
   "katsudonchan/road-to-557th-123-662-santa-bronze-public-lab",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-655",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-652"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-652",
+  "avazaku/elf-calc-a-warm-start-costs-two-registers"
  ],
  "last_submitted": 123651
 }
