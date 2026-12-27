@@ -1026,3 +1026,5 @@ date_utc,source,total,delta,replaced,winners
 2026-12-27 06:45:50,submit,123666,-1,0,0
 2026-12-27 08:01:03,nb:siemmebrahtu/lb-123-665-verified-public-merge-what-changed,123665,1,1,1
 2026-12-27 08:01:07,submit,123665,-1,0,0
+2026-12-27 08:15:45,nb:oralia/santa-2026-123685-dag-splicing-lab,123663,2,2,2
+2026-12-27 08:16:07,submit,123663,-2,0,0
