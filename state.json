@@ -3413,7 +3413,12 @@
   "ozertuu/santa-2026-public-frontier-lb-123-660": "",
   "kozykappa/santa-2026-verified-public-frontier-lb-123661": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-660": "",
-  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-660": ""
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-660": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-657": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-657": "",
+  "siemmebrahtu/lb-123-657-verified-public-merge-what-changed": "",
+  "jinusun/santa-2026-lb-123-659-register-wall-atlas": "",
+  "joweiwie/santa-2026-cross-basin-vsa-gcg-gpu-lb-123-657": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4431,5 +4436,5 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-662",
   "katsudonchan/road-to-557th-123-662-santa-bronze-public-lab"
  ],
- "last_submitted": 123659
+ "last_submitted": 123657
 }
