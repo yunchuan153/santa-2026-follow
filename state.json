@@ -3324,7 +3324,9 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-700": "",
   "siemmebrahtu/lb-123-700-verified-public-merge-what-changed": "",
   "joweiwie/santa-2026-cross-basin-vsa-gcg-gpu-lb-123-700": "",
-  "avazaku/elf-calc-shifted-windows-and-exact-scheduling": ""
+  "avazaku/elf-calc-shifted-windows-and-exact-scheduling": "",
+  "siemmebrahtu/lb-123-699-verified-public-merge-what-changed": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-699": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4327,7 +4329,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-725",
   "michaeljan/santa-2026-where-the-frontier-still-moves",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-724",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-723"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-723",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-699"
  ],
- "last_submitted": 123698
+ "last_submitted": 123697
 }
