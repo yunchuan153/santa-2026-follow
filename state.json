@@ -3450,7 +3450,10 @@
   "liyouyi/santa-2026-123-614-five-shorter-programs": "",
   "jinusun/santa-2026-lb-123-613-register-wall-atlas": "",
   "kozykappa/verified-public-frontier-lb-123613": "",
-  "kozykappa/verified-public-frontier-replay-lb-123613": ""
+  "kozykappa/verified-public-frontier-replay-lb-123613": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-610": "",
+  "siemmebrahtu/lb-123-610-verified-public-merge-what-changed": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-610": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4474,5 +4477,5 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-613",
   "avazaku/elf-calc-one-less-write-seven-more-registers"
  ],
- "last_submitted": 123613
+ "last_submitted": 123610
 }
