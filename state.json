@@ -3462,7 +3462,13 @@
   "kozykappa/verified-public-frontier-replay-lb-123607": "",
   "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-607": "",
   "ozertuu/santa-2026-public-frontier-lb-123-607": "",
-  "jinusun/santa-2026-lb-123-607-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-123-607-register-wall-atlas": "",
+  "kozykappa/santa-2026-the-cost-of-one-step": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-606": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-606": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-606": "",
+  "siemmebrahtu/lb-123-606-verified-public-merge-what-changed": "",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-606": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4487,7 +4493,8 @@
   "avazaku/elf-calc-one-less-write-seven-more-registers",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-607",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-607",
-  "spicyohi13/would-your-solver-find-it"
+  "spicyohi13/would-your-solver-find-it",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-606"
  ],
- "last_submitted": 123607
+ "last_submitted": 123606
 }
