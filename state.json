@@ -3369,7 +3369,10 @@
   "avazaku/elf-calc-14-writes-6-fewer-registers": "",
   "siemmebrahtu/lb-123-667-verified-public-merge-what-changed": "",
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-667": "",
-  "akibshaikh07/santa-2026-lb-123627-merge-value-fusion": ""
+  "akibshaikh07/santa-2026-lb-123627-merge-value-fusion": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-666": "",
+  "siemmebrahtu/lb-123-666-verified-public-merge-what-changed": "",
+  "joweiwie/santa-2026-cross-basin-vsa-gcg-gpu-lb-123-666": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4383,5 +4386,5 @@
   "bytetraveller/santa-2026-123687-verified-frontier",
   "katsudonchan/road-to-557th-123-668-santa-bronze-public-lab"
  ],
- "last_submitted": 123667
+ "last_submitted": 123666
 }
