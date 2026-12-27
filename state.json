@@ -3331,7 +3331,12 @@
   "siemmebrahtu/lb-123-698-verified-public-merge-what-changed": "",
   "joweiwie/santa-2026-cross-basin-vsa-gcg-gpu-lb-123-698": "",
   "avazaku/elf-calc-ten-window-offsets-three-winners": "",
-  "ozertuu/santa-2026-public-frontier-lb-123-698": ""
+  "ozertuu/santa-2026-public-frontier-lb-123-698": "",
+  "omralinovtllama/santa-2026-20-dead-ends-measured-lb-123-695": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-695": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-695": "",
+  "siemmebrahtu/lb-123-695-verified-public-merge-what-changed": "",
+  "hamatz/santa-2026-public-frontier-lb-123-695": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4336,7 +4341,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-724",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-723",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-699",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-698"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-698",
+  "leoprovorov/santa-26-inside-1000-programs-in-3d"
  ],
- "last_submitted": 123696
+ "last_submitted": 123693
 }
