@@ -3470,7 +3470,17 @@
   "siemmebrahtu/lb-123-606-verified-public-merge-what-changed": "",
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-606": "",
   "jinusun/santa-2026-lb-123-606-register-wall-atlas": "",
-  "avazaku/elf-calc-six-passes-three-scan-orders": ""
+  "avazaku/elf-calc-six-passes-three-scan-orders": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-605": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-605": "",
+  "siemmebrahtu/lb-123-605-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-605": "",
+  "sharad9369/santa-2026-v386-boruikang-fork": "",
+  "sharad9369/santa-2026-v386-oralia670-fork": "",
+  "sharad9369/santa-2026-v386-leocutregrow-fork": "",
+  "sharad9369/santa-2026-v386-leoprovorov3d-fork": "",
+  "sharad9369/santa-2026-v386-jinusun606-fork": "",
+  "sharad9369/santa-2026-v386-ozertuu606-fork": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4497,7 +4507,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-607",
   "spicyohi13/would-your-solver-find-it",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-606",
-  "akibshaikh07/santa-2026-lb-123606-merge-value-fusion"
+  "akibshaikh07/santa-2026-lb-123606-merge-value-fusion",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-605"
  ],
- "last_submitted": 123606
+ "last_submitted": 123605
 }
