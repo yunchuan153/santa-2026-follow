@@ -3447,7 +3447,8 @@
   "siemmebrahtu/lb-123-613-verified-public-merge-what-changed": "",
   "ozertuu/santa-2026-public-frontier-lb-123-613": "",
   "liyouyi/santa-2026-123-614-five-shorter-programs": "",
-  "jinusun/santa-2026-lb-123-613-register-wall-atlas": ""
+  "jinusun/santa-2026-lb-123-613-register-wall-atlas": "",
+  "kozykappa/verified-public-frontier-lb-123613": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4468,7 +4469,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-652",
   "avazaku/elf-calc-a-warm-start-costs-two-registers",
   "katsudonchan/road-to-557th-123-651-santa-bronze-public-lab",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-613"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-613",
+  "avazaku/elf-calc-one-less-write-seven-more-registers"
  ],
  "last_submitted": 123613
 }
