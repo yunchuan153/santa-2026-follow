@@ -3561,7 +3561,10 @@
   "avazaku/elf-calc-swap-two-passes-lose-a-register": "",
   "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-595": "",
   "akibshaikh07/santa-2026-lb-123595-merge-value-fusion": "",
-  "sharad9369/santa-2026-v408-leocutregrow-fork": ""
+  "sharad9369/santa-2026-v408-leocutregrow-fork": "",
+  "siemmebrahtu/lb-123-592-verified-public-merge-what-changed": "",
+  "hamatz/santa-2026-public-frontier-lb-123-592": "",
+  "raunakdey07/santa-2026-elf-calculator-123-595": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4609,5 +4612,5 @@
   "dabansherwani/santa-2026-24-ideas-0-gains-why-the-lb-holds",
   "katsudonchan/road-to-557th-123-595-santa-bronze-public-lab"
  ],
- "last_submitted": 123595
+ "last_submitted": 123592
 }
