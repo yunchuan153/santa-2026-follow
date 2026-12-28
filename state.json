@@ -3492,7 +3492,12 @@
   "sharad9369/santa-2026-v388-dennis-fork": "",
   "sharad9369/santa-2026-v388-ozertuu605-fork": "",
   "danielwycoff/santa-2026-solver-progression-v11-v13-123-606": "",
-  "sharad9369/santa-2026-v388-leocutregrow-fork": ""
+  "sharad9369/santa-2026-v388-leocutregrow-fork": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-604": "",
+  "jinusun/santa-2026-lb-123-604-register-wall-atlas": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-604": "",
+  "siemmebrahtu/lb-123-604-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-604": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4521,7 +4526,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-606",
   "akibshaikh07/santa-2026-lb-123606-merge-value-fusion",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-605",
-  "katsudonchan/road-to-557th-123-605-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-605-santa-bronze-public-lab",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-604"
  ],
- "last_submitted": 123605
+ "last_submitted": 123604
 }
