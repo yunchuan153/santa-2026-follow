@@ -3551,7 +3551,13 @@
   "akibshaikh07/santa-2026-lb-123596-merge-value-fusion": "",
   "avazaku/elf-calc-four-offsets-two-fewer-registers": "",
   "liyouyi/santa-2026-same-score-517-puzzles-with-a-plan-b": "",
-  "helloromiro/santa-2026-same-score-different-graphs-123596": ""
+  "helloromiro/santa-2026-same-score-different-graphs-123596": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-595": "",
+  "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-595": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-595": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-595": "",
+  "siemmebrahtu/lb-123-595-verified-public-merge-what-changed": "",
+  "helloromiro/santa-2026-same-score-different-graphs-123595": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4594,7 +4600,8 @@
   "aryanawasthiteykik/santa-2026-elf-toolkit-quickstart-lb-123-596",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-596",
   "katsudonchan/road-to-557th-123-596-santa-bronze-public-lab",
-  "sharad9369/santa-2026-v402-katsudon596-fork"
+  "sharad9369/santa-2026-v402-katsudon596-fork",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-595"
  ],
- "last_submitted": 123596
+ "last_submitted": 123595
 }
