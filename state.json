@@ -3564,7 +3564,11 @@
   "sharad9369/santa-2026-v408-leocutregrow-fork": "",
   "siemmebrahtu/lb-123-592-verified-public-merge-what-changed": "",
   "hamatz/santa-2026-public-frontier-lb-123-592": "",
-  "raunakdey07/santa-2026-elf-calculator-123-595": ""
+  "raunakdey07/santa-2026-elf-calculator-123-595": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-592": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-592": "",
+  "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-592": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-592": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4610,7 +4614,8 @@
   "sharad9369/santa-2026-v402-katsudon596-fork",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-595",
   "dabansherwani/santa-2026-24-ideas-0-gains-why-the-lb-holds",
-  "katsudonchan/road-to-557th-123-595-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-595-santa-bronze-public-lab",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-592"
  ],
  "last_submitted": 123592
 }
