@@ -3588,7 +3588,11 @@
   "danielwycoff/santa-2026-solver-progression-v14-v17-123-606": "",
   "bytetraveller/santa-2026-123592-verified-frontier": "",
   "vigneshsankar1962/santa-2026-rudolph-register-packing-and-polish": "",
-  "vigneshsankar1962/santa-2026-hyperwalk-pollard-rho-synthesizer": ""
+  "vigneshsankar1962/santa-2026-hyperwalk-pollard-rho-synthesizer": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-591": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-591": "",
+  "siemmebrahtu/lb-123-591-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-591": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4637,7 +4641,8 @@
   "katsudonchan/road-to-557th-123-595-santa-bronze-public-lab",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-592",
   "sharad9369/santa-2026-v414-katsudon595-fork",
-  "katsudonchan/road-to-557th-123-592-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-592-santa-bronze-public-lab",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-591"
  ],
- "last_submitted": 123592
+ "last_submitted": 123591
 }
