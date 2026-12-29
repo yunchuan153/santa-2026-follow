@@ -3604,7 +3604,12 @@
   "sharad9369/santa-2026-v422-ozertuu591-fork": "",
   "sharad9369/santa-2026-v422-bytetraveller592-fork": "",
   "avazaku/elf-calc-six-vs-eight-passes-same-window-budget": "",
-  "liyouyi/santa-2026-don-t-delete-your-old-solutions": ""
+  "liyouyi/santa-2026-don-t-delete-your-old-solutions": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-588": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-588": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-588": "",
+  "siemmebrahtu/lb-123-588-verified-public-merge-what-changed": "",
+  "hamatz/santa-2026-public-frontier-lb-123-588": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4656,7 +4661,9 @@
   "katsudonchan/road-to-557th-123-592-santa-bronze-public-lab",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-591",
   "c8h10n4o2caffe/santa-2026-sanity-checker-before-submitting",
-  "sharad9369/santa-2026-v422-katsudon592-fork"
+  "sharad9369/santa-2026-v422-katsudon592-fork",
+  "gamerdsinghvi/santa-2026-triwalk-live-annealing-lb-123-588",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-588"
  ],
- "last_submitted": 123591
+ "last_submitted": 123588
 }
