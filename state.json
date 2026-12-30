@@ -3670,7 +3670,11 @@
   "hamatz/santa-2026-public-frontier-lb-123-566": "",
   "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-566": "",
   "ozertuu/santa-2026-verified-frontier-lb-123-566": "",
-  "avazaku/elf-calc-stride-3-cuts-289-solver-calls": ""
+  "avazaku/elf-calc-stride-3-cuts-289-solver-calls": "",
+  "ozertuu/santa-2026-verified-frontier-lb-123-565": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-565": "",
+  "siemmebrahtu/lb-123-565-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-565": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4741,7 +4745,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-569",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-566",
   "s00u7a/how-to-hit-123-573-public-verified-lab",
-  "katsudonchan/road-to-557th-123-566-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-566-santa-bronze-public-lab",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-565"
  ],
- "last_submitted": 123566
+ "last_submitted": 123565
 }
