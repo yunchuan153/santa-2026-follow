@@ -3652,7 +3652,10 @@
   "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-573": "",
   "avazaku/elf-calc-register-pressure-in-38-windows": "",
   "hazard1919/123-573-verified-public-lab-santa-2026": "",
-  "bytetraveller/santa-2026-123573-verified-frontier": ""
+  "bytetraveller/santa-2026-123573-verified-frontier": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-570": "",
+  "siemmebrahtu/lb-123-570-verified-public-merge-what-changed": "",
+  "hamatz/santa-2026-public-frontier-lb-123-570": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4717,7 +4720,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-574",
   "katsudonchan/road-to-557th-123-574-santa-bronze-public-lab",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-573",
-  "katsudonchan/road-to-557th-123-573-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-573-santa-bronze-public-lab",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-570",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-570"
  ],
- "last_submitted": 123573
+ "last_submitted": 123570
 }
