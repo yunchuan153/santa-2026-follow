@@ -3677,7 +3677,11 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-565": "",
   "avazaku/elf-calc-three-phase-window-scheduling": "",
   "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-565": "",
-  "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-565": ""
+  "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-565": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-562": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-562": "",
+  "siemmebrahtu/lb-123-562-verified-public-merge-what-changed": "",
+  "hamatz/santa-2026-public-frontier-lb-123-562": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4750,7 +4754,8 @@
   "s00u7a/how-to-hit-123-573-public-verified-lab",
   "katsudonchan/road-to-557th-123-566-santa-bronze-public-lab",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-565",
-  "katsudonchan/road-to-557th-123-565-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-565-santa-bronze-public-lab",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-562"
  ],
- "last_submitted": 123565
+ "last_submitted": 123562
 }
