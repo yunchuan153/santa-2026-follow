@@ -3749,7 +3749,11 @@
   "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-526": "",
   "ozertuu/santa-2026-public-frontier-lb-123-526": "",
   "avazaku/elf-calc-selective-sweep-in-39-windows": "",
-  "danielwycoff/santa-2026-solver-progression-puzzle-showcase": ""
+  "danielwycoff/santa-2026-solver-progression-puzzle-showcase": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-525": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-525": "",
+  "siemmebrahtu/lb-123-525-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-525": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4839,7 +4843,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-527",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-526",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-526",
-  "katsudonchan/road-to-557th-123-526-santa-bronze-public-lab"
+  "katsudonchan/road-to-557th-123-526-santa-bronze-public-lab",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-525",
+  "hamadmohd973/santa-2026-submission-validator"
  ],
- "last_submitted": 123526
+ "last_submitted": 123525
 }
