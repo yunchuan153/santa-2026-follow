@@ -3755,7 +3755,8 @@
   "siemmebrahtu/lb-123-525-verified-public-merge-what-changed": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-525": "",
   "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-525": "",
-  "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-525": ""
+  "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-525": "",
+  "avazaku/elf-calc-sliding-windows-around-the-peak": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4847,7 +4848,8 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-526",
   "katsudonchan/road-to-557th-123-526-santa-bronze-public-lab",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-525",
-  "hamadmohd973/santa-2026-submission-validator"
+  "hamadmohd973/santa-2026-submission-validator",
+  "valentinbelousov/santa-2026-where-did-the-last-32-steps-come-from"
  ],
  "last_submitted": 123525
 }
