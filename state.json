@@ -222,7 +222,8 @@
   "labring/santa-2026-35420-puzzles-with-exact-optima",
   "amitv113/santa-2026-lengths-123518",
   "yujiyyy/santa-2026-lengths-123429",
-  "aaravagarwal411/shortest-addition-chains-oeis"
+  "aaravagarwal411/shortest-addition-chains-oeis",
+  "taruki/santa-2026-lengths-123199"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -5004,7 +5005,8 @@
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-245",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-244",
   "siemmebrahtu/lb-123-243-verified-public-merge-what-changed",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-243"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-243",
+  "katsudonchan/road-to-557th-123-243-santa-bronze-public-lab"
  ],
  "last_submitted": 123243
 }
