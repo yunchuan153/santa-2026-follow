@@ -221,7 +221,8 @@
   "lucifer19/top6porto",
   "labring/santa-2026-35420-puzzles-with-exact-optima",
   "amitv113/santa-2026-lengths-123518",
-  "yujiyyy/santa-2026-lengths-123429"
+  "yujiyyy/santa-2026-lengths-123429",
+  "aaravagarwal411/shortest-addition-chains-oeis"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -3868,7 +3869,8 @@
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-244": "",
   "georgymamarin/santa-2026-public-frontier-register-windows": "",
   "avazaku/elf-calc-half-price-for-repeat-windows": "",
-  "shionao7/santa-2026-public-frontier-123244": ""
+  "shionao7/santa-2026-public-frontier-123244": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-243": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4996,7 +4998,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-246",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-245",
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-245",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-244"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-244",
+  "siemmebrahtu/lb-123-243-verified-public-merge-what-changed"
  ],
- "last_submitted": 123244
+ "last_submitted": 123243
 }
