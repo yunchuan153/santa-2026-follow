@@ -3813,7 +3813,9 @@
   "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-268": "",
   "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-268": "",
   "avazaku/elf-calc-early-leaves-vs-local-scheduling": "",
-  "leksik/santa-2026-a-prefix-tree-in-48-registers": ""
+  "leksik/santa-2026-a-prefix-tree-in-48-registers": "",
+  "siemmebrahtu/lb-123-267-verified-public-merge-what-changed": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-267": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4927,7 +4929,9 @@
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-515",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-268",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-268",
-  "liyouyi/santa-2026-did-we-pick-the-right-17-puzzles"
+  "liyouyi/santa-2026-did-we-pick-the-right-17-puzzles",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-267",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-267"
  ],
- "last_submitted": 123268
+ "last_submitted": 123267
 }
