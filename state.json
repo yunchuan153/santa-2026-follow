@@ -3806,7 +3806,10 @@
   "sanpier/lb-123-514-verified-merge-own-annealing": "",
   "avazaku/elf-calc-a-14-write-sweep-beats-peak-first": "",
   "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-514": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-514": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-514": "",
+  "siemmebrahtu/lb-123-268-verified-public-merge-what-changed": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-268": "",
+  "moritzpaal/cool-santa": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4917,7 +4920,9 @@
   "katsudonchan/road-to-557th-123-518-santa-bronze-public-lab",
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-518",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-514",
-  "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-515"
+  "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-515",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-268",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-268"
  ],
- "last_submitted": 123514
+ "last_submitted": 123268
 }
