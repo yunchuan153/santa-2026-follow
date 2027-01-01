@@ -3815,7 +3815,10 @@
   "avazaku/elf-calc-early-leaves-vs-local-scheduling": "",
   "leksik/santa-2026-a-prefix-tree-in-48-registers": "",
   "siemmebrahtu/lb-123-267-verified-public-merge-what-changed": "",
-  "ozertuu/santa-2026-public-frontier-lb-123-267": ""
+  "ozertuu/santa-2026-public-frontier-lb-123-267": "",
+  "avazaku/elf-calc-reverse-the-passes-shift-the-windows": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-267": "",
+  "penguin069/santa-elf-calculator-123277": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4931,7 +4934,9 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-268",
   "liyouyi/santa-2026-did-we-pick-the-right-17-puzzles",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-267",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-267"
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-267",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-250",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-250"
  ],
- "last_submitted": 123267
+ "last_submitted": 123250
 }

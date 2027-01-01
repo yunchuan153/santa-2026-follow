@@ -1128,3 +1128,5 @@ date_utc,source,total,delta,replaced,winners
 2027-01-01 10:30:51,submit,123268,-246,0,0
 2027-01-01 12:01:00,nb:siemmebrahtu/lb-123-267-verified-public-merge-what-changed,123267,1,1,1
 2027-01-01 12:01:04,submit,123267,-1,0,0
+2027-01-01 12:15:58,nb:penguin069/santa-elf-calculator-123277,123250,17,10,10
+2027-01-01 12:16:00,submit,123250,-17,0,0
