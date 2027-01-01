@@ -3870,7 +3870,11 @@
   "georgymamarin/santa-2026-public-frontier-register-windows": "",
   "avazaku/elf-calc-half-price-for-repeat-windows": "",
   "shionao7/santa-2026-public-frontier-123244": "",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-243": ""
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-243": "",
+  "shionao7/santa-2026-public-frontier-123243": "",
+  "avazaku/elf-calc-center-the-peak-in-each-window": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-243": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-243": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -4999,7 +5003,8 @@
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-245",
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-245",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-244",
-  "siemmebrahtu/lb-123-243-verified-public-merge-what-changed"
+  "siemmebrahtu/lb-123-243-verified-public-merge-what-changed",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-243"
  ],
  "last_submitted": 123243
 }
