@@ -3929,7 +3929,11 @@
   "siemmebrahtu/lb-123-232-verified-public-merge-what-changed": "",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-232": "",
   "avazaku/elf-calc-break-window-ties-backwards": "",
-  "ozertuu/santa-2026-public-frontier-lb-123-232": ""
+  "ozertuu/santa-2026-public-frontier-lb-123-232": "",
+  "sanpier/lb-123-231-verified-merge-own-annealing": "",
+  "siemmebrahtu/lb-123-231-verified-public-merge-what-changed": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-231": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-231": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -5082,7 +5086,8 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-232",
   "sanpier/lb-123-232-verified-merge-own-annealing",
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-232",
-  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-231"
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-231",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-231"
  ],
- "last_submitted": 123232
+ "last_submitted": 123231
 }
