@@ -94,7 +94,8 @@
   "accelra/santa-2026-wave218-gpu-public": "",
   "shionao7/santa-2026-frontier-programs-123248": "",
   "shionao7/santa-2026-frontier-programs-123247": "",
-  "shionao7/santa-2026-frontier-programs-123246": ""
+  "shionao7/santa-2026-frontier-programs-123246": "",
+  "labring/santa-2026-free-up-registers-without-extra-steps": ""
  },
  "block": [
   "mahdiseddigh/santa-2026-leaderboard-history",
@@ -3920,7 +3921,8 @@
   "ozertuu/santa-2026-public-frontier-lb-123-233": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-233": "",
   "siemmebrahtu/lb-123-233-verified-public-merge-what-changed": "",
-  "sanpier/lb-123-233-verified-merge-own-annealing": ""
+  "sanpier/lb-123-233-verified-merge-own-annealing": "",
+  "gamerdsinghvi/santa-2026-triwalk-annealing-ii-lb-123-234": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
