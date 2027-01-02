@@ -3951,7 +3951,10 @@
   "sanpier/lb-123-205-verified-merge-own-annealing": "",
   "ozertuu/santa-2026-public-frontier-lb-123-205": "",
   "avazaku/elf-calc-mask-or-revisit-register-peaks": "",
-  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-205": ""
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-205": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-183": "",
+  "gothamjocker/santa-2026-verified-frontier-lb-123-183": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-185": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -5116,7 +5119,10 @@
   "siemmebrahtu/lb-123-207-verified-public-merge-what-changed",
   "siemmebrahtu/lb-123-205-verified-public-merge-what-changed",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-205",
-  "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-205"
+  "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-205",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-183",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-183",
+  "mdmobashirrahman/retired-builders-push-further-lb-123-185"
  ],
- "last_submitted": 123205
+ "last_submitted": 123183
 }
