@@ -1164,3 +1164,5 @@ date_utc,source,total,delta,replaced,winners
 2027-01-02 09:15:45,submit,123232,-1,0,0
 2027-01-02 13:15:36,nb:sanpier/lb-123-231-verified-merge-own-annealing,123231,1,1,1
 2027-01-02 13:15:39,submit,123231,-1,0,0
+2027-01-02 16:15:43,nb:sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-210,123210,21,16,16
+2027-01-02 16:15:49,submit,123210,-21,0,0

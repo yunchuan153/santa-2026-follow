@@ -3935,7 +3935,11 @@
   "ozertuu/santa-2026-public-frontier-lb-123-231": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-231": "",
   "omralinovtllama/santa-2026-how-programs-get-shorter-lb-123-231": "",
-  "avazaku/elf-calc-12-vs-14-writes-per-window": ""
+  "avazaku/elf-calc-12-vs-14-writes-per-window": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-210": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-212": "",
+  "gothamjocker/santa-2026-verified-frontier-lb-123-210": "",
+  "sanpier/lb-123-214-verified-merge-own-annealing": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -5090,7 +5094,10 @@
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-232",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-231",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-231",
-  "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-231"
+  "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-231",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-210",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-212",
+  "siemmebrahtu/lb-123-212-verified-public-merge-what-changed"
  ],
- "last_submitted": 123231
+ "last_submitted": 123210
 }
