@@ -3890,7 +3890,12 @@
   "siemmebrahtu/lb-123-239-verified-public-merge-what-changed": "",
   "ozertuu/santa-2026-public-frontier-lb-123-239": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-239": "",
-  "shionao7/santa-2026-public-frontier-123241": ""
+  "shionao7/santa-2026-public-frontier-123241": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-238": "",
+  "ozertuu/santa-2026-public-frontier-lb-123-238": "",
+  "siemmebrahtu/lb-123-238-verified-public-merge-what-changed": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-238": "",
+  "shionao7/santa-2026-public-frontier-123239": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -5026,7 +5031,8 @@
   "katsudonchan/road-to-557th-123-242-santa-bronze-public-lab",
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-242",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-241",
-  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-239"
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-239",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-238"
  ],
- "last_submitted": 123239
+ "last_submitted": 123238
 }
