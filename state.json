@@ -225,7 +225,8 @@
   "yujiyyy/santa-2026-lengths-123429",
   "aaravagarwal411/shortest-addition-chains-oeis",
   "taruki/santa-2026-lengths-123199",
-  "shoheiyoshinari/santa-2026-per-puzzle-lengths-123234"
+  "shoheiyoshinari/santa-2026-per-puzzle-lengths-123234",
+  "dosssi4nzk/kaggle-2027-verification-ledgers"
  ],
  "kernels_white": {
   "viktorbarbarich/two-free-points-fit-it-into-48-registers": "",
@@ -3954,7 +3955,10 @@
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-205": "",
   "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-183": "",
   "gothamjocker/santa-2026-verified-frontier-lb-123-183": "",
-  "ozertuu/santa-2026-public-frontier-lb-123-185": ""
+  "ozertuu/santa-2026-public-frontier-lb-123-185": "",
+  "sefacicek46/santa-2026-hyperwalk-pollard-rho-lb-123-182": "",
+  "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-182": "",
+  "sanpier/lb-123-183-verified-merge-own-annealing": ""
  },
  "kernels_block": [
   "goodpjw2008/santa-2026-triwalk-live-annealing-lb-125-116",
@@ -5122,7 +5126,10 @@
   "aryanawasthiteykik/santa-2026-got-a-spare-step-lb-123-205",
   "goodpjw2008/santa-2026-gap-guided-gpu-rebuild-lb-123-183",
   "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-183",
-  "mdmobashirrahman/retired-builders-push-further-lb-123-185"
+  "mdmobashirrahman/retired-builders-push-further-lb-123-185",
+  "ozertuu/santa-2026-public-frontier-lb-123-182",
+  "sefacicek46/santa-2026-beam-dict-open-frontier-lb-123-182",
+  "siemmebrahtu/lb-123-183-verified-public-merge-what-changed"
  ],
- "last_submitted": 123183
+ "last_submitted": 123182
 }
